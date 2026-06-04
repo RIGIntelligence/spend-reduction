@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "description": "30+ paid SaaS/tool subscriptions mapped to free open-source alternatives for RIG spend reduction. Verified as of June 2026.",
+    "total_mappings": 35,
+    "generated": "2026-06-04"
+  },
+  "categories": {
+    "ai_ml": [
+      {
+        "paid": "ChatGPT Plus ($20/mo)",
+        "oss_alternative": "Ollama + Open WebUI (local LLMs)",
+        "savings": "$240/yr",
+        "notes": "Run Llama 3, Mistral, DeepSeek locally. No API costs.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/ollama-migration.md"
+      },
+      {
+        "paid": "Claude Pro / Anthropic API",
+        "oss_alternative": "Continue.dev + Ollama (local code assistant)",
+        "savings": "$240-1200/yr",
+        "notes": "VS Code / JetBrains plugin with local models. No token limits.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/continue-dev-setup.md"
+      },
+      {
+        "paid": "Midjourney ($30/mo)",
+        "oss_alternative": "Stable Diffusion (Automatic1111 / ComfyUI) + CivitAI models",
+        "savings": "$360/yr",
+        "notes": "Full control, no usage limits, local generation.",
+        "migration_difficulty": "high",
+        "build_card": "build-cards/stable-diffusion-setup.md"
+      },
+      {
+        "paid": "Firecrawl (web scraping)",
+        "oss_alternative": "Crawl4AI + Playwright Stealth",
+        "savings": "$20-200/mo",
+        "notes": "Python-based AI crawler with stealth browser. Self-hosted.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/crawl4ai-setup.md"
+      }
+    ],
+    "design_collaboration": [
+      {
+        "paid": "Figma ($15/mo editor)",
+        "oss_alternative": "Penpot (self-hosted)",
+        "savings": "$180/yr",
+        "notes": "Full design tool, SVG-native, self-hostable via Docker.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/penpot-setup.md"
+      },
+      {
+        "paid": "Canva Pro ($13/mo)",
+        "oss_alternative": "Inkscape + Penpot",
+        "savings": "$156/yr",
+        "notes": "Vector editing + design. No templates but full creative control.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/inkscape-migration.md"
+      },
+      {
+        "paid": "Adobe Creative Cloud ($60/mo)",
+        "oss_alternative": "GIMP + Inkscape + DaVinci Resolve + Kdenlive",
+        "savings": "$720/yr",
+        "notes": "Full creative suite replacement. DaVinci Resolve is industry-grade.",
+        "migration_difficulty": "high",
+        "build_card": "build-cards/adobe-oss-replacement.md"
+      }
+    ],
+    "development_tools": [
+      {
+        "paid": "GitHub Copilot ($10/mo)",
+        "oss_alternative": "Continue.dev + Ollama (local) or Codeium (free tier)",
+        "savings": "$120/yr",
+        "notes": "Local code completion with no data leaving your machine.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/copilot-oss-replacement.md"
+      },
+      {
+        "paid": "Cursor Pro ($20/mo)",
+        "oss_alternative": "VS Code + Continue.dev + Aider",
+        "savings": "$240/yr",
+        "notes": "Aider provides agentic coding. VS Code + Continue for inline completion.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/cursor-oss-replacement.md"
+      },
+      {
+        "paid": "Linear ($8/user/mo)",
+        "oss_alternative": "Plane (self-hosted) or Taiga",
+        "savings": "$96/user/yr",
+        "notes": "Full project management, issues, cycles, and roadmaps.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/plane-setup.md"
+      },
+      {
+        "paid": "Notion ($10/mo)",
+        "oss_alternative": "AppFlowy or Outline",
+        "savings": "$120/yr",
+        "notes": "AppFlowy: Notion-like with local-first data. Outline: team wiki.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/appflowy-setup.md"
+      },
+      {
+        "paid": "Sentry ($26/mo)",
+        "oss_alternative": "GlitchTip (Sentry-compatible, self-hosted)",
+        "savings": "$312/yr",
+        "notes": "Drop-in Sentry replacement. Same SDK, your server.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/glitchtip-setup.md"
+      },
+      {
+        "paid": "Postman ($12/mo)",
+        "oss_alternative": "Hoppscotch (self-hosted) or Bruno",
+        "savings": "$144/yr",
+        "notes": "Bruno stores collections as files in git. Hoppscotch has full API testing.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/bruno-setup.md"
+      }
+    ],
+    "hosting_infrastructure": [
+      {
+        "paid": "Vercel Pro ($20/mo)",
+        "oss_alternative": "Coolify (self-hosted Vercel/Netlify alternative)",
+        "savings": "$240/yr",
+        "notes": "Deploy Next.js, Node, Python. On your own VPS. One-click deploys.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/coolify-setup.md"
+      },
+      {
+        "paid": "AWS / GCP / Azure (variable)",
+        "oss_alternative": "Hetzner + Docker + Coolify",
+        "savings": "60-80% of cloud bill",
+        "notes": "Hetzner dedicated servers at cloud VPS prices. 10x cheaper bandwidth.",
+        "migration_difficulty": "high",
+        "build_card": "build-cards/hetzner-migration.md"
+      },
+      {
+        "paid": "DigitalOcean ($6-48/mo)",
+        "oss_alternative": "Hetzner Cloud + Coolify",
+        "savings": "50-70%",
+        "notes": "Hetzner offers more compute for less. European DCs available.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/hetzner-migration.md"
+      },
+      {
+        "paid": "Supabase Pro ($25/mo)",
+        "oss_alternative": "Supabase Self-Hosted (Docker)",
+        "savings": "$300/yr",
+        "notes": "Exact same API, self-hosted on your hardware. Full control.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/supabase-self-hosted.md"
+      },
+      {
+        "paid": "Cloudflare Pro ($20/mo)",
+        "oss_alternative": "Nginx Proxy Manager + Cloudflare Free",
+        "savings": "$240/yr",
+        "notes": "Free Cloudflare tier handles DNS + DDoS. NPM for reverse proxy.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/nginx-proxy-setup.md"
+      }
+    ],
+    "communication": [
+      {
+        "paid": "Slack Pro ($8.75/user/mo)",
+        "oss_alternative": "Mattermost (self-hosted) or Rocket.Chat",
+        "savings": "$105/user/yr",
+        "notes": "Mattermost is Slack-compatible, self-hosted. Full API.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/mattermost-setup.md"
+      },
+      {
+        "paid": "Zoom Pro ($15/mo)",
+        "oss_alternative": "Jitsi Meet (self-hosted)",
+        "savings": "$180/yr",
+        "notes": "Unlimited meetings, no time limits, self-hosted.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/jitsi-setup.md"
+      },
+      {
+        "paid": "Calendly ($10/mo)",
+        "oss_alternative": "Cal.com (self-hosted)",
+        "savings": "$120/yr",
+        "notes": "Full scheduling platform. Open source. Calendly API compatible.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/calcom-setup.md"
+      },
+      {
+        "paid": "Resend (email API)",
+        "oss_alternative": "Postal (self-hosted email platform)",
+        "savings": "$20-100/mo",
+        "notes": "Full email sending platform with webhook handling.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/postal-setup.md"
+      }
+    ],
+    "analytics_monitoring": [
+      {
+        "paid": "Datadog ($15/host/mo)",
+        "oss_alternative": "Grafana + Prometheus + Loki (LGTM stack)",
+        "savings": "$180/host/yr",
+        "notes": "Industry standard OSS monitoring stack. Full dashboards + alerting.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/grafana-stack-setup.md"
+      },
+      {
+        "paid": "Mixpanel / Amplitude ($$$)",
+        "oss_alternative": "PostHog (self-hosted)",
+        "savings": "$1,000+/yr",
+        "notes": "Product analytics, feature flags, session recording. Self-hosted free.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/posthog-setup.md"
+      },
+      {
+        "paid": "Google Analytics 360 ($150K/yr)",
+        "oss_alternative": "Plausible Analytics (self-hosted) or Umami",
+        "savings": "$149,880/yr",
+        "notes": "Privacy-first, lightweight, self-hosted. GDPR compliant by default.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/plausible-setup.md"
+      },
+      {
+        "paid": "Hotjar ($32/mo)",
+        "oss_alternative": "PostHog (session recording) or OpenReplay",
+        "savings": "$384/yr",
+        "notes": "PostHog includes heatmaps + session replay. OpenReplay is dedicated.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/posthog-setup.md"
+      }
+    ],
+    "security": [
+      {
+        "paid": "1Password ($3/mo)",
+        "oss_alternative": "Bitwarden (self-hosted via Vaultwarden)",
+        "savings": "$36/yr",
+        "notes": "Full password management, self-hosted. All premium features free.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/vaultwarden-setup.md"
+      },
+      {
+        "paid": "Auth0 ($23/mo+)",
+        "oss_alternative": "Keycloak or Zitadel (self-hosted)",
+        "savings": "$276+/yr",
+        "notes": "Full SSO, OIDC, SAML. Enterprise-grade authentication.",
+        "migration_difficulty": "high",
+        "build_card": "build-cards/zitadel-setup.md"
+      },
+      {
+        "paid": "LastPass / Dashlane ($4-8/mo)",
+        "oss_alternative": "Bitwarden / Vaultwarden",
+        "savings": "$48-96/yr",
+        "notes": "Import from LastPass directly. Self-host option available.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/vaultwarden-setup.md"
+      }
+    ],
+    "media_entertainment": [
+      {
+        "paid": "Spotify ($12/mo)",
+        "oss_alternative": "Navidrome + Symfonium (self-hosted music)",
+        "savings": "$144/yr",
+        "notes": "Stream your own music library. Symfonium is a great Android client.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/navidrome-setup.md"
+      },
+      {
+        "paid": "YouTube Premium ($14/mo)",
+        "oss_alternative": "NewPipe (Android) / FreeTube (Desktop) + Pi-hole",
+        "savings": "$168/yr",
+        "notes": "No ads, background play, downloads. Pi-hole blocks tracking.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/youtube-oss.md"
+      },
+      {
+        "paid": "Netflix ($15.50/mo)",
+        "oss_alternative": "Jellyfin (self-hosted media server)",
+        "savings": "$186/yr",
+        "notes": "Stream your own media. Full Netflix-like interface.",
+        "migration_difficulty": "medium",
+        "build_card": "build-cards/jellyfin-setup.md"
+      }
+    ],
+    "automation_nocode": [
+      {
+        "paid": "Zapier ($30/mo)",
+        "oss_alternative": "n8n (self-hosted workflow automation)",
+        "savings": "$360/yr",
+        "notes": "400+ integrations, visual workflow builder. Self-hostable.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/n8n-setup.md"
+      },
+      {
+        "paid": "Make / Integromat ($9/mo)",
+        "oss_alternative": "n8n or Activepieces",
+        "savings": "$108/yr",
+        "notes": "Activepieces is newer, cleaner UI. Both self-hostable.",
+        "migration_difficulty": "low",
+        "build_card": "build-cards/n8n-setup.md"
+      }
+    ]
+  },
+  "total_potential_savings": {
+    "estimated_monthly_savings_usd": "Varies by stack (typically $200-$500/mo for a solo operator, $2K-$10K/mo for teams)",
+    "biggest_single_savings": "AWS → Hetzner (60-80% reduction)",
+    "lowest_hanging_fruit": [
+      "GitHub Copilot → Continue.dev + Ollama",
+      "Sentry → GlitchTip",
+      "Calendly → Cal.com",
+      "Notion → AppFlowy",
+      "1Password → Vaultwarden"
+    ]
+  }
+}

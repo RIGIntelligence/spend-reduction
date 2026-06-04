@@ -1,0 +1,184 @@
+{
+  "mode": "dry_run",
+  "generated_at": "2026-06-04T20:38:40.612549+00:00",
+  "scraper": "scrape_subscriptions.py",
+  "version": "1.0.0",
+  "would_scan": {
+    "source": "Gmail inbox (last 90 days)",
+    "search_terms": [
+      "receipt",
+      "invoice",
+      "subscription",
+      "billing",
+      "payment confirmed",
+      "your receipt",
+      "paid",
+      "monthly statement",
+      "renewal",
+      "charged"
+    ],
+    "vendor_patterns_loaded": 47,
+    "estimated_emails_to_scan": 200
+  },
+  "vendor_coverage": {
+    "Adobe Creative Cloud": [
+      "adobe",
+      "creative cloud"
+    ],
+    "Amazon Prime": [
+      "amazon prime",
+      "prime membership"
+    ],
+    "Amazon Web Services": [
+      "aws",
+      "amazon web services"
+    ],
+    "Anthropic": [
+      "anthropic",
+      "claude"
+    ],
+    "Apple Music": [
+      "apple music"
+    ],
+    "Apple iCloud": [
+      "icloud",
+      "apple.*storage"
+    ],
+    "Atlassian": [
+      "atlassian",
+      "jira",
+      "confluence",
+      "trello"
+    ],
+    "Canva": [
+      "canva"
+    ],
+    "ChatGPT / OpenAI": [
+      "openai",
+      "chatgpt",
+      "gpt-4"
+    ],
+    "ChatGPT Plus": [
+      "chatgpt plus",
+      "chatgpt.*subscription"
+    ],
+    "ClickUp": [
+      "clickup"
+    ],
+    "Cloudflare": [
+      "cloudflare"
+    ],
+    "Cursor": [
+      "cursor.*(?:pro|subscription|billing)"
+    ],
+    "Datadog": [
+      "datadog"
+    ],
+    "DigitalOcean": [
+      "digitalocean",
+      "digital ocean"
+    ],
+    "Discord Nitro": [
+      "discord.*nitro"
+    ],
+    "Disney+": [
+      "disney\\+",
+      "disney plus"
+    ],
+    "Dropbox": [
+      "dropbox"
+    ],
+    "Figma": [
+      "figma"
+    ],
+    "Firecrawl": [
+      "firecrawl"
+    ],
+    "GitHub": [
+      "github.*(?:pro|team|copilot|enterprise)"
+    ],
+    "Google One": [
+      "google one"
+    ],
+    "Grammarly": [
+      "grammarly"
+    ],
+    "Heroku": [
+      "heroku"
+    ],
+    "Hetzner": [
+      "hetzner"
+    ],
+    "HubSpot": [
+      "hubspot"
+    ],
+    "Linear": [
+      "linear\\.app"
+    ],
+    "LinkedIn Premium": [
+      "linkedin.*premium"
+    ],
+    "Midjourney": [
+      "midjourney"
+    ],
+    "Netflix": [
+      "netflix"
+    ],
+    "Notion": [
+      "notion"
+    ],
+    "Ollama Cloud": [
+      "ollama.*cloud"
+    ],
+    "OpenAI API": [
+      "openai.*api",
+      "openai.*usage"
+    ],
+    "Patreon": [
+      "patreon"
+    ],
+    "Postiz": [
+      "postiz"
+    ],
+    "Resend": [
+      "resend"
+    ],
+    "Sentry": [
+      "sentry"
+    ],
+    "Slack": [
+      "slack"
+    ],
+    "Spotify": [
+      "spotify"
+    ],
+    "Stripe": [
+      "stripe"
+    ],
+    "Supabase": [
+      "supabase"
+    ],
+    "Tailwind UI": [
+      "tailwind.*ui",
+      "tailwindui"
+    ],
+    "Tavily": [
+      "tavily"
+    ],
+    "Twilio": [
+      "twilio"
+    ],
+    "Vercel": [
+      "vercel"
+    ],
+    "YouTube Premium": [
+      "youtube.*premium",
+      "youtube.*music"
+    ],
+    "Zoom": [
+      "zoom"
+    ]
+  },
+  "next_step": "Run with --execute to perform live Gmail scan.",
+  "output_path": "/Users/mikerodgers/rig-workspace/spend-reduction/gmail-audit/subscription_report.json"
+}
