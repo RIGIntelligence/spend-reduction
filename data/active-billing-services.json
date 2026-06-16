@@ -1,0 +1,247 @@
+{
+  "scan_date": "2026-06-16T12:20:29.809365",
+  "email": "rodgemd1@gmail.com",
+  "total_billing_services": 40,
+  "services": [
+    {
+      "domain": "account.z.ai",
+      "sender": "\"Z.ai\" <notifications@account.z.ai>",
+      "subject": "Your zai invoice #INV-303134-202606-0001 & receipt #RCPT-303134-202606-0001",
+      "snippet": "Receipt from zai $604.8 Paid June 14, 2026 Receipt numberRCPT-303134-202606-0001 Invoice numberINV-303134-202606-0001 download invoice icon Download i"
+    },
+    {
+      "domain": "adobe.com",
+      "sender": "Adobe <custsupp@adobe.com>",
+      "subject": "Michael, your monthly invoice for Iowa State University (Ames, IA) is available",
+      "snippet": "We&#39;ve successfully processed payment for your upcoming billing period. \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c"
+    },
+    {
+      "domain": "anoma.ly",
+      "sender": "Anomaly <invoice+statements@anoma.ly>",
+      "subject": "Your receipt from Anomaly #2626-3438",
+      "snippet": "Your receipt from Anomaly #2626-3438 \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+    },
+    {
+      "domain": "anthropic.com",
+      "sender": "\"Anthropic, PBC\" <invoice+statements@mail.anthropic.com>",
+      "subject": "Your receipt from Anthropic, PBC #2130-2383-2639",
+      "snippet": "Your receipt from Anthropic, PBC #2130-2383-2639 \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+    },
+    {
+      "domain": "apify.com",
+      "sender": "Apify Billing <billing@apify.com>",
+      "subject": "Apify invoice #202606092770 payment successful",
+      "snippet": "Apify Hi Mike, This is an automatic notification that we received your payment of 613.33 USD. The invoice is attached. This notification relates to yo"
+    },
+    {
+      "domain": "appsgeyser.com",
+      "sender": "Alex Martynov <martynov@appsgeyser.com>",
+      "subject": "Your Premium subscription will renew itself on 25-Aug-2025 - AppsGeyser",
+      "snippet": "Your AppsGeyser Premium subscription will auto-renew on 25-Aug-2025 Hey there, We thought you&#39;d like to know that your subscription will renew soo"
+    },
+    {
+      "domain": "aws.com",
+      "sender": "Amazon Web Services <invoicing@aws.com>",
+      "subject": "Amazon Web Services Billing Statement Available [Account: 831622639108]",
+      "snippet": "AWS logo Greetings from Amazon Web Services, This e-mail confirms that your latest billing statement, for the account ending in ****9108, is available"
+    },
+    {
+      "domain": "e.legalzoom.com",
+      "sender": "LegalZoom <services@e.legalzoom.com>",
+      "subject": "Finish your LLC for 40% off",
+      "snippet": "Save on Pro and Premium plans with this limited-time offer. LegalZoom Sign in | View online Get 40% off your LLC Get 40% off your LLC Claim my offer H"
+    },
+    {
+      "domain": "ealltrails.com",
+      "sender": "AllTrails <no-reply@email.alltrails.com>",
+      "subject": "Your AllTrails+ membership expires soon!",
+      "snippet": "Make the most of every minute outside \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f\u200c \u034f"
+    },
+    {
+      "domain": "eclearme.com",
+      "sender": "CLEAR <hello@email.clearme.com>",
+      "subject": "CLEAR Renewal",
+      "snippet": "Your CLEAR+ Membership renews in 33 days. \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c "
+    },
+    {
+      "domain": "elegalzoom.com",
+      "sender": "LegalZoom <noreply@email.legalzoom.com>",
+      "subject": "Your LegalZoom Receipt for Order #91689301",
+      "snippet": "LegalZoom Sign in Thank you! We&#39;ve received your automatic order. Track order We&#39;re excited to be a part of this journey with you. Here&#39;s "
+    },
+    {
+      "domain": "eplaystation.com",
+      "sender": "PlayStation <email@email.playstation.com>",
+      "subject": "PlayStation Plus: Upcoming payment",
+      "snippet": "Upcoming payment for your ongoing PlayStation Plus subscription \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c "
+    },
+    {
+      "domain": "gcom",
+      "sender": "D A <davemarkaballe@gmail.com>",
+      "subject": "Payment Confirmation - Order ID: 48587211",
+      "snippet": "Hello Michael Rodgers, We have got your payment! Your order has been approved. Usually, tracking codes are provided within 3-5 business days through y"
+    },
+    {
+      "domain": "google.com",
+      "sender": "Google One <googleone-noreply@google.com>",
+      "subject": "Renew to keep using Gemini in Ultra",
+      "snippet": "You&#39;ll be out of storage in 3 days when your plan ends \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+    },
+    {
+      "domain": "jina.ai",
+      "sender": "Jina AI GmbH <invoice+statements@jina.ai>",
+      "subject": "Your receipt from Jina AI GmbH #2252-7717",
+      "snippet": "Your receipt from Jina AI GmbH #2252-7717 \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f "
+    },
+    {
+      "domain": "langgenius.ai",
+      "sender": "\"LangGenius, Inc.\" <upcoming-invoice@langgenius.ai>",
+      "subject": "Your LangGenius, Inc. subscription will renew soon",
+      "snippet": "This is a friendly reminder that your LangGenius, Inc. subscription for Dify Professional Plan will automatically renew on June 22, 2026. \u034f \u034f \u034f \u034f \u034f \u034f "
+    },
+    {
+      "domain": "mailer.myexpresstoll.com",
+      "sender": "expresstollstatements@mailer.myexpresstoll.com",
+      "subject": "ExpressToll Monthly Statement",
+      "snippet": "Dear Valued Customer, Summer Travel is Coming. Your ExpressToll account works across E470 and our partner toll roads, so you can move smoothly through"
+    },
+    {
+      "domain": "member.americanexpress.com",
+      "sender": "American Express <americanexpress@member.americanexpress.com>",
+      "subject": "Michael, still considering an American Express\u00ae Personal Loan?",
+      "snippet": "Take advantage of flexible repayment options and competitive rates exclusively for eligible Card Members. Manage Email Preferences No Images? View thi"
+    },
+    {
+      "domain": "nabucasa.com",
+      "sender": "support@nabucasa.com",
+      "subject": "Your Home Assistant Cloud subscription will renew soon",
+      "snippet": "Your Home Assistant Cloud Subscription will renew soon This is a friendly reminder that your Home Assistant Cloud Subscription will automatically rene"
+    },
+    {
+      "domain": "namecheap.com",
+      "sender": "Namecheap Renewals <renewals@namecheap.com>",
+      "subject": "Michael, top up account balance for auto-renewal",
+      "snippet": "Top up your account funds to ensure successful renewal. \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c "
+    },
+    {
+      "domain": "news.bizjournals.com",
+      "sender": "\"Heather Ladage, Publisher\" <reply@news.bizjournals.com>",
+      "subject": "Marty Brooks fired, with board saying it is for cause",
+      "snippet": "New-to-market retailer sets opening at The Corners View in Browser Weekend Edition Jun. 13, 2026 Quick Links: Digital Edition | Subscription Renewal |"
+    },
+    {
+      "domain": "news.paypal.com",
+      "sender": "PayPal <noreply@news.paypal.com>",
+      "subject": "In a pinch? Bag Dad\u2019s gift. Stay on budget \ud83d\ude4c",
+      "snippet": "Michael Rodgers - Pay in 4 to shop for Father&#39;s Day with smaller payments View Online PayPal Father&#39;s Day is coming in hot We&#39;re only days"
+    },
+    {
+      "domain": "news.pitchbook.com",
+      "sender": "PitchBook News <news-noreply@news.pitchbook.com>",
+      "subject": "AI is scaring lenders from software",
+      "snippet": "Record PE funding for clean energy market; ranking Q1&#39;s busiest lenders; a $780M continuation fund for Centauri Health June 16, 2026 | Read online"
+    },
+    {
+      "domain": "notify.cloudflare.com",
+      "sender": "Cloudflare Registrar <noreply@notify.cloudflare.com>",
+      "subject": "Domain registered - jakestudio.ai",
+      "snippet": "Cloudflare Review important information about registration renewal, WHOIS contact information, and performance and security tools for your domain. Dom"
+    },
+    {
+      "domain": "notify.vonage.com",
+      "sender": "no-reply@notify.vonage.com",
+      "subject": "Vonage APIs - Your number subscriptions will renew next week",
+      "snippet": "Vonage Portal of Engagement Hi Michael, Some of your virtual number subscriptions will renew soon. We will automatically deduct the cost from your acc"
+    },
+    {
+      "domain": "o.delta.com",
+      "sender": "Delta Air Lines <DeltaAirLines@o.delta.com>",
+      "subject": "Michael, Your June SkyMiles Statement Is Here",
+      "snippet": "Stay connected this month. View as a web page DELTA AIR LINES #6562909249 Gold Medallion \u00ae 153961 Miles Michael&#39;s Status Tracker Activity As Of 5/"
+    },
+    {
+      "domain": "paypal.com",
+      "sender": "\"service@paypal.com\" <service@paypal.com>",
+      "subject": "Receipt for your PayPal payment",
+      "snippet": "Michael Rodgers, thanks for paying with PayPal. Michael Rodgers - Here&#39;s your receipt. Thanks for paying with PayPal To see the payment details, l"
+    },
+    {
+      "domain": "replit.com",
+      "sender": "Replit <notifications@replit.com>",
+      "subject": "Replit: 100% of Credits used on your Pro Plan",
+      "snippet": "You have used 100% of Credits \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c\u200b\u200d\u200e\u200f\ufeff \u200c"
+    },
+    {
+      "domain": "rugiet.com",
+      "sender": "RUGIET <customercare@rugiet.com>",
+      "subject": "You're about to run out, a prescription renewal is required",
+      "snippet": "Stay on track with your treatment. \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+    },
+    {
+      "domain": "s.usa.experian.com",
+      "sender": "Experian <support@s.usa.experian.com>",
+      "subject": "Your monthly account statement is here, Michael",
+      "snippet": "Review your account statement Experian Logo Membership ID# 10016870673408 Sign In Check out your monthly account statement 12 unread notifications 12 "
+    },
+    {
+      "domain": "serpapi.com",
+      "sender": "SerpApi <no-reply@serpapi.com>",
+      "subject": "[SerpApi] Your searches are exhausted",
+      "snippet": "Your searches are exhausted Hi Mike Rodgers, Oops! Your application just tried to make a search on SerpApi, but it looks like you&#39;ve used up all y"
+    },
+    {
+      "domain": "spotify.com",
+      "sender": "Spotify <no-reply@spotify.com>",
+      "subject": "Last chance: give a friend 3 months of Premium free",
+      "snippet": "Offer ends June 22. Share Your Link. The party&#39;s almost over. Don&#39;t forget to bring a friend. You&#39;ve had the music. You&#39;ve had the mem"
+    },
+    {
+      "domain": "squarespace.com",
+      "sender": "Squarespace <no-reply@squarespace.com>",
+      "subject": "Your Squarespace Domain vitalizemke.com renews soon.",
+      "snippet": "Squarespace domains Your Squarespace Domain renews soon. Hi Michael, As a friendly reminder, your Squarespace Domain is set to auto-renew soon. No act"
+    },
+    {
+      "domain": "stripe.com",
+      "sender": "Typefully <invoice+statements+acct_1Hpb70GLPNaaUeg2@stripe.com>",
+      "subject": "Your receipt from Typefully #2248-6555",
+      "snippet": "Your receipt from Typefully #2248-6555 \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f"
+    },
+    {
+      "domain": "substack.com",
+      "sender": "LLM Watch Premium <xaiguy+the-week-in-ai-agents@substack.com>",
+      "subject": "AI Agents of the Week: Papers You Should Know About",
+      "snippet": "Get ahead of the curve with LLM Watch \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f "
+    },
+    {
+      "domain": "united.com",
+      "sender": "United Airlines <Receipts@united.com>",
+      "subject": "eTicket Itinerary and Receipt for Confirmation JXVSHB",
+      "snippet": "Tue, Jun 16, 2026 Thank you for choosing United. A receipt of your purchase is shown below. Please retain this email receipt for your records. Get rea"
+    },
+    {
+      "domain": "ups.com",
+      "sender": "UPS <mcinfo@ups.com>",
+      "subject": "You've Submitted a Delivery Change Request",
+      "snippet": "UPS Hi Michael, We&#39;ve received your delivery change request. You asked us to: Deliver on a new date Track Your Package \u203a You may see a temporary h"
+    },
+    {
+      "domain": "user.nfhsnetwork.com",
+      "sender": "NFHS Network <communications@user.nfhsnetwork.com>",
+      "subject": "NFHS Network Purchase Receipt",
+      "snippet": "NFHS Network Thank you for subscribing! Michael, Thank you for subscribing to the NFHS Network! Here are your subscription details: Monthly Subscripti"
+    },
+    {
+      "domain": "welcome.americanexpress.com",
+      "sender": "American Express <AmericanExpress@welcome.americanexpress.com>",
+      "subject": "Important Notice: Your June 2026 Statement",
+      "snippet": "Log in to view your statement and see these changes online MICHAEL D RODGERS Account Ending: 66003 Your June 2026 statement is ready Please view your "
+    },
+    {
+      "domain": "youtube.com",
+      "sender": "YouTube <noreply-purchases@youtube.com>",
+      "subject": "Welcome to YouTube Premium",
+      "snippet": "Hi Mike, Welcome to your YouTube Premium membership! Get started Welcome aboard! The YouTube team Order Date Jun 13, 2026 Order Number 580002196804548"
+    }
+  ]
+}

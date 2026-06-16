@@ -1,0 +1,273 @@
+{
+  "keeping": [
+    {
+      "merchant": "OpenRouter",
+      "monthly": 1493.73
+    },
+    {
+      "merchant": "Recall (GetRecall.ai)",
+      "monthly": 335.5
+    },
+    {
+      "merchant": "OpenAI",
+      "monthly": 249.79,
+      "note": "DOWNGRADE to lower tier"
+    },
+    {
+      "merchant": "GitHub",
+      "monthly": 61.2
+    }
+  ],
+  "cancelling": [
+    {
+      "merchant": "LegalZoom",
+      "monthly": 385.55
+    },
+    {
+      "merchant": "Jina AI",
+      "monthly": 325.0
+    },
+    {
+      "merchant": "Firecrawl",
+      "monthly": 300.0
+    },
+    {
+      "merchant": "Consensus",
+      "monthly": 271.86
+    },
+    {
+      "merchant": "Together AI",
+      "monthly": 202.5
+    },
+    {
+      "merchant": "Browser Use",
+      "monthly": 200.0
+    },
+    {
+      "merchant": "Apollo.io",
+      "monthly": 198.73
+    },
+    {
+      "merchant": "Instantly",
+      "monthly": 194.84
+    },
+    {
+      "merchant": "Modal.com",
+      "monthly": 180.72
+    },
+    {
+      "merchant": "Docker",
+      "monthly": 151.41
+    },
+    {
+      "merchant": "Apify",
+      "monthly": 144.84
+    },
+    {
+      "merchant": "Tavily AI",
+      "monthly": 140.0
+    },
+    {
+      "merchant": "Google One",
+      "monthly": 134.98
+    },
+    {
+      "merchant": "Voyage AI",
+      "monthly": 124.98
+    },
+    {
+      "merchant": "Gamma.app",
+      "monthly": 108.0
+    },
+    {
+      "merchant": "Apple",
+      "monthly": 107.11
+    },
+    {
+      "merchant": "Ollama",
+      "monthly": 101.32
+    },
+    {
+      "merchant": "Hyperbrowser.ai",
+      "monthly": 100.0
+    },
+    {
+      "merchant": "Comfy.org",
+      "monthly": 100.0
+    },
+    {
+      "merchant": "RunPod",
+      "monthly": 100.0
+    },
+    {
+      "merchant": "AlphaVantage",
+      "monthly": 99.99
+    },
+    {
+      "merchant": "Ben AI",
+      "monthly": 97.0
+    },
+    {
+      "merchant": "Attio",
+      "monthly": 86.0
+    },
+    {
+      "merchant": "Euro",
+      "monthly": 85.0
+    },
+    {
+      "merchant": "SerpApi",
+      "monthly": 75.0
+    },
+    {
+      "merchant": "Tripo AI",
+      "monthly": 72.47
+    },
+    {
+      "merchant": "Uber Trip",
+      "monthly": 68.19
+    },
+    {
+      "merchant": "Cursor AI",
+      "monthly": 67.84
+    },
+    {
+      "merchant": "n8n Cloud",
+      "monthly": 63.09
+    },
+    {
+      "merchant": "HuggingFace",
+      "monthly": 60.8
+    },
+    {
+      "merchant": "Formspree",
+      "monthly": 60.0
+    },
+    {
+      "merchant": "Dify",
+      "monthly": 59.0
+    },
+    {
+      "merchant": "LinkedIn Premium",
+      "monthly": 57.29
+    },
+    {
+      "merchant": "Namecheap",
+      "monthly": 57.06
+    },
+    {
+      "merchant": "LinkedIn",
+      "monthly": 54.57
+    },
+    {
+      "merchant": "Google Workspace (tran)",
+      "monthly": 53.0
+    },
+    {
+      "merchant": "Canva",
+      "monthly": 51.0
+    },
+    {
+      "merchant": "Bright Data",
+      "monthly": 50.0
+    },
+    {
+      "merchant": "Hunter.io",
+      "monthly": 49.0
+    },
+    {
+      "merchant": "Uizard",
+      "monthly": 38.0
+    },
+    {
+      "merchant": "Topaz Labs",
+      "monthly": 37.0
+    },
+    {
+      "merchant": "Excalidraw",
+      "monthly": 36.0
+    },
+    {
+      "merchant": "Blotato",
+      "monthly": 29.0
+    },
+    {
+      "merchant": "Composio",
+      "monthly": 29.0
+    },
+    {
+      "merchant": "Google Workspace (rodg)",
+      "monthly": 27.07
+    },
+    {
+      "merchant": "Vercel",
+      "monthly": 25.03
+    },
+    {
+      "merchant": "X Developer Platform",
+      "monthly": 25.0
+    },
+    {
+      "merchant": "Bolt (StackBlitz)",
+      "monthly": 25.0
+    },
+    {
+      "merchant": "Postiz",
+      "monthly": 24.5
+    },
+    {
+      "merchant": "LangChain LangSmith",
+      "monthly": 22.88
+    },
+    {
+      "merchant": "Windsurf",
+      "monthly": 21.03
+    },
+    {
+      "merchant": "Link.com (Dyad)",
+      "monthly": 21.03
+    },
+    {
+      "merchant": "Resend",
+      "monthly": 20.0
+    },
+    {
+      "merchant": "Abacus.AI",
+      "monthly": 20.0
+    },
+    {
+      "merchant": "TapTzy",
+      "monthly": 19.98
+    },
+    {
+      "merchant": "Spotify",
+      "monthly": 19.94
+    },
+    {
+      "merchant": "Spline.design",
+      "monthly": 19.84
+    },
+    {
+      "merchant": "LightPanda",
+      "monthly": 19.0
+    },
+    {
+      "merchant": "Typefully",
+      "monthly": 16.0
+    },
+    {
+      "merchant": "Fly.io",
+      "monthly": 15.33
+    }
+  ],
+  "monthly_savings": 5348.77,
+  "annual_savings": 64185.24,
+  "notes": [
+    "OpenRouter: KEEP all",
+    "GitHub: KEEP all",
+    "Supabase: KEEP (not on this card)",
+    "Recall: Keep mike@mketech.org account, cancel rodgemd1@gmail.com account",
+    "Claude/Anthropic: Keep one account",
+    "Codex/OpenAI: Downgrade to lower tier"
+  ]
+}

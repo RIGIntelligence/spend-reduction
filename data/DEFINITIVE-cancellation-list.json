@@ -1,0 +1,262 @@
+{
+  "scan_date": "2026-06-16T12:20:29.809365",
+  "email": "rodgemd1@gmail.com",
+  "method": "Gmail API inbox scan (306 emails, 129 domains, 40 billing services)",
+  "total_paid_subscriptions": 28,
+  "total_monthly_cost": 942.5,
+  "total_annual_cost": 11310.0,
+  "cancellation_list": [
+    {
+      "service": "CLEAR",
+      "domain": "eclearme.com",
+      "monthly_cost": 189,
+      "annual_cost": 2268,
+      "cancel_url": "https://www.clearme.com/account",
+      "email_subject": "CLEAR Renewal",
+      "email_sender": "CLEAR <hello@email.clearme.com>"
+    },
+    {
+      "service": "LegalZoom",
+      "domain": "elegalzoom.com",
+      "monthly_cost": 79,
+      "annual_cost": 948,
+      "cancel_url": "https://www.legalzoom.com/account",
+      "email_subject": "Your LegalZoom Receipt for Order #91689301",
+      "email_sender": "LegalZoom <noreply@email.legalzoom.com>"
+    },
+    {
+      "service": "SerpApi",
+      "domain": "serpapi.com",
+      "monthly_cost": 75,
+      "annual_cost": 900,
+      "cancel_url": "https://serpapi.com/account/billing",
+      "email_subject": "[SerpApi] Your searches are exhausted",
+      "email_sender": "SerpApi <no-reply@serpapi.com>"
+    },
+    {
+      "service": "Adobe Creative Cloud",
+      "domain": "adobe.com",
+      "monthly_cost": 60,
+      "annual_cost": 720,
+      "cancel_url": "https://account.adobe.com/plans",
+      "email_subject": "Michael, your monthly invoice for Iowa State University (Ames, IA) is available",
+      "email_sender": "Adobe <custsupp@adobe.com>"
+    },
+    {
+      "service": "Amazon Web Services",
+      "domain": "aws.com",
+      "monthly_cost": 50,
+      "annual_cost": 600,
+      "cancel_url": "https://console.aws.amazon.com/billing",
+      "email_subject": "Amazon Web Services Billing Statement Available [Account: 831622639108]",
+      "email_sender": "Amazon Web Services <invoicing@aws.com>"
+    },
+    {
+      "service": "Rugiet (prescription)",
+      "domain": "rugiet.com",
+      "monthly_cost": 50,
+      "annual_cost": 600,
+      "cancel_url": "https://rugiet.com/account",
+      "email_subject": "You're about to run out, a prescription renewal is required",
+      "email_sender": "RUGIET <customercare@rugiet.com>"
+    },
+    {
+      "service": "Apify",
+      "domain": "apify.com",
+      "monthly_cost": 49,
+      "annual_cost": 588,
+      "cancel_url": "https://my.apify.com/billing",
+      "email_subject": "Apify invoice #202606092770 payment successful",
+      "email_sender": "Apify Billing <billing@apify.com>"
+    },
+    {
+      "service": "AllTrails+",
+      "domain": "ealltrails.com",
+      "monthly_cost": 36,
+      "annual_cost": 432,
+      "cancel_url": "https://www.alltrails.com/settings/subscription",
+      "email_subject": "Your AllTrails+ membership expires soon!",
+      "email_sender": "AllTrails <no-reply@email.alltrails.com>"
+    },
+    {
+      "service": "ExpressToll",
+      "domain": "mailer.myexpresstoll.com",
+      "monthly_cost": 30,
+      "annual_cost": 360,
+      "cancel_url": "https://www.myexpresstoll.com/account",
+      "email_subject": "ExpressToll Monthly Statement",
+      "email_sender": "expresstollstatements@mailer.myexpresstoll.com"
+    },
+    {
+      "service": "LangGenius (Dify)",
+      "domain": "langgenius.ai",
+      "monthly_cost": 29,
+      "annual_cost": 348,
+      "cancel_url": "https://langgenius.ai/account",
+      "email_subject": "Your LangGenius, Inc. subscription will renew soon",
+      "email_sender": "\"LangGenius, Inc.\" <upcoming-invoice@langgenius.ai>"
+    },
+    {
+      "service": "Google One / AI Ultra",
+      "domain": "google.com",
+      "monthly_cost": 25,
+      "annual_cost": 300,
+      "cancel_url": "https://one.google.com/settings",
+      "email_subject": "Renew to keep using Gemini in Ultra",
+      "email_sender": "Google One <googleone-noreply@google.com>"
+    },
+    {
+      "service": "Replit Pro",
+      "domain": "replit.com",
+      "monthly_cost": 25,
+      "annual_cost": 300,
+      "cancel_url": "https://replit.com/account/billing",
+      "email_subject": "Replit: 100% of Credits used on your Pro Plan",
+      "email_sender": "Replit <notifications@replit.com>"
+    },
+    {
+      "service": "Experian Credit",
+      "domain": "s.usa.experian.com",
+      "monthly_cost": 25,
+      "annual_cost": 300,
+      "cancel_url": "https://www.experian.com/account",
+      "email_subject": "Your monthly account statement is here, Michael",
+      "email_sender": "Experian <support@s.usa.experian.com>"
+    },
+    {
+      "service": "Z.AI (GLM API)",
+      "domain": "account.z.ai",
+      "monthly_cost": 20,
+      "annual_cost": 240,
+      "cancel_url": "https://z.ai/account/billing",
+      "email_subject": "Your zai invoice #INV-303134-202606-0001 & receipt #RCPT-303134-202606-0001",
+      "email_sender": "\"Z.ai\" <notifications@account.z.ai>"
+    },
+    {
+      "service": "Anthropic API / Claude Pro",
+      "domain": "anthropic.com",
+      "monthly_cost": 20,
+      "annual_cost": 240,
+      "cancel_url": "https://console.anthropic.com/settings/billing",
+      "email_subject": "Your receipt from Anthropic, PBC #2130-2383-2639",
+      "email_sender": "\"Anthropic, PBC\" <invoice+statements@mail.anthropic.com>"
+    },
+    {
+      "service": "Jina AI",
+      "domain": "jina.ai",
+      "monthly_cost": 20,
+      "annual_cost": 240,
+      "cancel_url": "https://jina.ai/account/billing",
+      "email_subject": "Your receipt from Jina AI GmbH #2252-7717",
+      "email_sender": "Jina AI GmbH <invoice+statements@jina.ai>"
+    },
+    {
+      "service": "Squarespace (vitalizemke.com domain)",
+      "domain": "squarespace.com",
+      "monthly_cost": 20,
+      "annual_cost": 240,
+      "cancel_url": "https://account.squarespace.com/billing",
+      "email_subject": "Your Squarespace Domain vitalizemke.com renews soon.",
+      "email_sender": "Squarespace <no-reply@squarespace.com>"
+    },
+    {
+      "service": "PlayStation Plus",
+      "domain": "eplaystation.com",
+      "monthly_cost": 18,
+      "annual_cost": 216,
+      "cancel_url": "https://www.playstation.com/account/subscription",
+      "email_subject": "PlayStation Plus: Upcoming payment",
+      "email_sender": "PlayStation <email@email.playstation.com>"
+    },
+    {
+      "service": "Anomaly",
+      "domain": "anoma.ly",
+      "monthly_cost": 15,
+      "annual_cost": 180,
+      "cancel_url": "https://anoma.ly/account",
+      "email_subject": "Your receipt from Anomaly #2626-3438",
+      "email_sender": "Anomaly <invoice+statements@anoma.ly>"
+    },
+    {
+      "service": "AppsGeyser Premium",
+      "domain": "appsgeyser.com",
+      "monthly_cost": 15,
+      "annual_cost": 180,
+      "cancel_url": "https://appsgeyser.com/account",
+      "email_subject": "Your Premium subscription will renew itself on 25-Aug-2025 - AppsGeyser",
+      "email_sender": "Alex Martynov <martynov@appsgeyser.com>"
+    },
+    {
+      "service": "Namecheap (domains)",
+      "domain": "namecheap.com",
+      "monthly_cost": 15,
+      "annual_cost": 180,
+      "cancel_url": "https://www.namecheap.com/settings/billing",
+      "email_subject": "Michael, top up account balance for auto-renewal",
+      "email_sender": "Namecheap Renewals <renewals@namecheap.com>"
+    },
+    {
+      "service": "Vonage APIs",
+      "domain": "notify.vonage.com",
+      "monthly_cost": 15,
+      "annual_cost": 180,
+      "cancel_url": "https://dashboard.nexmo.com/billing",
+      "email_subject": "Vonage APIs - Your number subscriptions will renew next week",
+      "email_sender": "no-reply@notify.vonage.com"
+    },
+    {
+      "service": "YouTube Premium",
+      "domain": "youtube.com",
+      "monthly_cost": 14,
+      "annual_cost": 168,
+      "cancel_url": "https://www.youtube.com/paid_memberships",
+      "email_subject": "Welcome to YouTube Premium",
+      "email_sender": "YouTube <noreply-purchases@youtube.com>"
+    },
+    {
+      "service": "Spotify Premium",
+      "domain": "spotify.com",
+      "monthly_cost": 12,
+      "annual_cost": 144,
+      "cancel_url": "https://www.spotify.com/account/subscription",
+      "email_subject": "Last chance: give a friend 3 months of Premium free",
+      "email_sender": "Spotify <no-reply@spotify.com>"
+    },
+    {
+      "service": "Cloudflare (domains)",
+      "domain": "notify.cloudflare.com",
+      "monthly_cost": 10,
+      "annual_cost": 120,
+      "cancel_url": "https://dash.cloudflare.com/profile/billing",
+      "email_subject": "Domain registered - jakestudio.ai",
+      "email_sender": "Cloudflare Registrar <noreply@notify.cloudflare.com>"
+    },
+    {
+      "service": "Typefully (via Stripe)",
+      "domain": "stripe.com",
+      "monthly_cost": 10,
+      "annual_cost": 120,
+      "cancel_url": "https://typefully.app/settings/billing",
+      "email_subject": "Your receipt from Typefully #2248-6555",
+      "email_sender": "Typefully <invoice+statements+acct_1Hpb70GLPNaaUeg2@stripe.com>"
+    },
+    {
+      "service": "Substack (LLM Watch Premium)",
+      "domain": "substack.com",
+      "monthly_cost": 10,
+      "annual_cost": 120,
+      "cancel_url": "https://substack.com/settings/subscription",
+      "email_subject": "AI Agents of the Week: Papers You Should Know About",
+      "email_sender": "LLM Watch Premium <xaiguy+the-week-in-ai-agents@substack.com>"
+    },
+    {
+      "service": "Home Assistant Cloud (NabuCasa)",
+      "domain": "nabucasa.com",
+      "monthly_cost": 6.5,
+      "annual_cost": 78.0,
+      "cancel_url": "https://account.nabu.casa/",
+      "email_subject": "Your Home Assistant Cloud subscription will renew soon",
+      "email_sender": "support@nabucasa.com"
+    }
+  ]
+}

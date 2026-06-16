@@ -1,0 +1,399 @@
+{
+  "generated": "2026-06-16",
+  "email": "rodgemd1@gmail.com",
+  "username": "rodgemd1",
+  "tools": [
+    "holehe",
+    "sherlock",
+    "recall-findings"
+  ],
+  "total_monthly_spend": 1066.2100000000003,
+  "total_annual_spend": 12794.520000000004,
+  "total_services": 64,
+  "cancellation_list": [
+    {
+      "name": "Fine-tuning credits",
+      "cost": 60,
+      "frequency": "monthly",
+      "category": "AI"
+    },
+    {
+      "name": "Adobe Creative Cloud",
+      "cost": 60,
+      "frequency": "monthly",
+      "category": "creative"
+    },
+    {
+      "name": "HubSpot Starter",
+      "cost": 50,
+      "frequency": "monthly",
+      "category": "CRM"
+    },
+    {
+      "name": "OpenRouter credits",
+      "cost": 50,
+      "frequency": "monthly",
+      "category": "AI"
+    },
+    {
+      "name": "RocketReach Pro",
+      "cost": 49,
+      "frequency": "monthly",
+      "category": "lead_gen"
+    },
+    {
+      "name": "Teamleader Pro",
+      "cost": 37.5,
+      "frequency": "monthly",
+      "category": "CRM"
+    },
+    {
+      "name": "Midjourney Pro",
+      "cost": 30,
+      "frequency": "monthly",
+      "category": "AI"
+    },
+    {
+      "name": "Pipedrive Professional",
+      "cost": 29.9,
+      "frequency": "monthly",
+      "category": "CRM"
+    },
+    {
+      "name": "GitLab Premium",
+      "cost": 29,
+      "frequency": "monthly",
+      "category": "dev"
+    },
+    {
+      "name": "Sentry",
+      "cost": 26,
+      "frequency": "monthly",
+      "category": "monitoring"
+    },
+    {
+      "name": "Mixpanel Growth",
+      "cost": 25,
+      "frequency": "monthly",
+      "category": "analytics"
+    },
+    {
+      "name": "Typeform Pro",
+      "cost": 25,
+      "frequency": "monthly",
+      "category": "productivity"
+    },
+    {
+      "name": "Replit Core",
+      "cost": 25,
+      "frequency": "monthly",
+      "category": "dev"
+    },
+    {
+      "name": "Nimble Business",
+      "cost": 25,
+      "frequency": "monthly",
+      "category": "CRM"
+    },
+    {
+      "name": "nocrm Expert",
+      "cost": 21,
+      "frequency": "monthly",
+      "category": "CRM"
+    },
+    {
+      "name": "Notion Team",
+      "cost": 20,
+      "frequency": "monthly",
+      "category": "productivity"
+    },
+    {
+      "name": "Airtable Pro",
+      "cost": 20,
+      "frequency": "monthly",
+      "category": "productivity"
+    },
+    {
+      "name": "Zapier Starter",
+      "cost": 20,
+      "frequency": "monthly",
+      "category": "automation"
+    },
+    {
+      "name": "Claude Pro",
+      "cost": 20,
+      "frequency": "monthly",
+      "category": "AI"
+    },
+    {
+      "name": "ChatGPT Plus",
+      "cost": 20,
+      "frequency": "monthly",
+      "category": "AI"
+    },
+    {
+      "name": "Perplexity Pro",
+      "cost": 20,
+      "frequency": "monthly",
+      "category": "AI"
+    },
+    {
+      "name": "Vercel Pro",
+      "cost": 20,
+      "frequency": "monthly",
+      "category": "hosting"
+    },
+    {
+      "name": "Cloudflare Pro",
+      "cost": 20,
+      "frequency": "monthly",
+      "category": "hosting"
+    },
+    {
+      "name": "Codecademy Pro",
+      "cost": 19.99,
+      "frequency": "monthly",
+      "category": "education"
+    },
+    {
+      "name": "Envato Elements",
+      "cost": 16.5,
+      "frequency": "monthly",
+      "category": "creative"
+    },
+    {
+      "name": "Atlassian Jira/Confluence",
+      "cost": 15.5,
+      "frequency": "monthly",
+      "category": "dev"
+    },
+    {
+      "name": "Figma Pro",
+      "cost": 15,
+      "frequency": "monthly",
+      "category": "design"
+    },
+    {
+      "name": "Mailchimp Standard",
+      "cost": 15,
+      "frequency": "monthly",
+      "category": "marketing"
+    },
+    {
+      "name": "Datadog",
+      "cost": 15,
+      "frequency": "monthly",
+      "category": "monitoring"
+    },
+    {
+      "name": "Evernote Pro",
+      "cost": 14.99,
+      "frequency": "monthly",
+      "category": "productivity"
+    },
+    {
+      "name": "Microsoft 365",
+      "cost": 12.99,
+      "frequency": "monthly",
+      "category": "productivity"
+    },
+    {
+      "name": "7cups Premium",
+      "cost": 12.99,
+      "frequency": "monthly",
+      "category": "therapy"
+    },
+    {
+      "name": "Loom Business",
+      "cost": 12.5,
+      "frequency": "monthly",
+      "category": "communication"
+    },
+    {
+      "name": "Zoom Pro",
+      "cost": 12.5,
+      "frequency": "monthly",
+      "category": "communication"
+    },
+    {
+      "name": "Spotify Premium",
+      "cost": 12,
+      "frequency": "monthly",
+      "category": "entertainment"
+    },
+    {
+      "name": "CodePen Pro",
+      "cost": 12,
+      "frequency": "monthly",
+      "category": "dev"
+    },
+    {
+      "name": "Dropbox Plus",
+      "cost": 10,
+      "frequency": "monthly",
+      "category": "storage"
+    },
+    {
+      "name": "GitHub Copilot",
+      "cost": 10,
+      "frequency": "monthly",
+      "category": "dev"
+    },
+    {
+      "name": "SoundCloud Go+",
+      "cost": 9.99,
+      "frequency": "monthly",
+      "category": "music"
+    },
+    {
+      "name": "Discord Nitro",
+      "cost": 9.99,
+      "frequency": "monthly",
+      "category": "communication"
+    },
+    {
+      "name": "Xing Premium",
+      "cost": 9.95,
+      "frequency": "monthly",
+      "category": "professional"
+    },
+    {
+      "name": "HuggingFace Pro",
+      "cost": 9,
+      "frequency": "monthly",
+      "category": "AI"
+    },
+    {
+      "name": "Dribbble Pro",
+      "cost": 9,
+      "frequency": "monthly",
+      "category": "design"
+    },
+    {
+      "name": "ngrok Pro",
+      "cost": 8.33,
+      "frequency": "monthly",
+      "category": "dev"
+    },
+    {
+      "name": "Calendly Pro",
+      "cost": 8,
+      "frequency": "monthly",
+      "category": "productivity"
+    },
+    {
+      "name": "Strava Subscription",
+      "cost": 7.99,
+      "frequency": "monthly",
+      "category": "fitness"
+    },
+    {
+      "name": "Smule VIP",
+      "cost": 7.99,
+      "frequency": "monthly",
+      "category": "music"
+    },
+    {
+      "name": "Slack Pro",
+      "cost": 7.25,
+      "frequency": "monthly",
+      "category": "communication"
+    },
+    {
+      "name": "Quora+",
+      "cost": 6.99,
+      "frequency": "monthly",
+      "category": "content"
+    },
+    {
+      "name": "Garmin Connect+",
+      "cost": 5.99,
+      "frequency": "monthly",
+      "category": "fitness"
+    },
+    {
+      "name": "Any.do Premium",
+      "cost": 5.99,
+      "frequency": "monthly",
+      "category": "productivity"
+    },
+    {
+      "name": "1Password Family",
+      "cost": 5,
+      "frequency": "monthly",
+      "category": "security"
+    },
+    {
+      "name": "Docker Hub Pro",
+      "cost": 5,
+      "frequency": "monthly",
+      "category": "dev"
+    },
+    {
+      "name": "Medium Membership",
+      "cost": 5,
+      "frequency": "monthly",
+      "category": "content"
+    },
+    {
+      "name": "Tumblr Post+",
+      "cost": 4.99,
+      "frequency": "monthly",
+      "category": "blogging"
+    },
+    {
+      "name": "Vivino Premium",
+      "cost": 4.99,
+      "frequency": "monthly",
+      "category": "lifestyle"
+    },
+    {
+      "name": "Freelancer Plus",
+      "cost": 4.95,
+      "frequency": "monthly",
+      "category": "freelance"
+    },
+    {
+      "name": "DNS/subdomain",
+      "cost": 4,
+      "frequency": "monthly",
+      "category": "infra"
+    },
+    {
+      "name": "Snapchat+",
+      "cost": 3.99,
+      "frequency": "monthly",
+      "category": "social"
+    },
+    {
+      "name": "Samsung Care+",
+      "cost": 3.99,
+      "frequency": "monthly",
+      "category": "tech"
+    },
+    {
+      "name": "IFTTT Pro",
+      "cost": 3.49,
+      "frequency": "monthly",
+      "category": "automation"
+    },
+    {
+      "name": "Last.fm Pro",
+      "cost": 3,
+      "frequency": "monthly",
+      "category": "music"
+    },
+    {
+      "name": "Google One",
+      "cost": 1.99,
+      "frequency": "monthly",
+      "category": "storage"
+    },
+    {
+      "name": "Patreon Creator",
+      "cost": 0,
+      "frequency": "monthly",
+      "category": "creator"
+    }
+  ]
+}

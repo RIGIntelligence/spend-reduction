@@ -1,0 +1,561 @@
+{
+  "email": "rodgemd1@gmail.com",
+  "username": "rodgemd1",
+  "scan_date": "2026-06-16",
+  "tools_used": [
+    "holehe",
+    "sherlock"
+  ],
+  "confirmed_accounts": {
+    "any.do": {
+      "source": "holehe",
+      "type": "productivity",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    },
+    "eventbrite": {
+      "source": "holehe",
+      "type": "events",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "freelancer.com": {
+      "source": "holehe+sherlock",
+      "type": "freelance",
+      "has_sub": true,
+      "sub_tier": "Freelancer Plus"
+    },
+    "hubspot": {
+      "source": "holehe",
+      "type": "CRM/marketing",
+      "has_sub": true,
+      "sub_tier": "Starter/Pro"
+    },
+    "office365": {
+      "source": "holehe",
+      "type": "productivity",
+      "has_sub": true,
+      "sub_tier": "Microsoft 365"
+    },
+    "replit": {
+      "source": "holehe",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Replit Core"
+    },
+    "spotify": {
+      "source": "holehe",
+      "type": "entertainment",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    },
+    "twitter/x": {
+      "source": "holehe",
+      "type": "social",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "audiojungle/envato": {
+      "source": "sherlock",
+      "type": "creative/assets",
+      "has_sub": true,
+      "sub_tier": "Elements"
+    },
+    "bluesky": {
+      "source": "sherlock",
+      "type": "social",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "discord": {
+      "source": "holehe+sherlock",
+      "type": "communication",
+      "has_sub": true,
+      "sub_tier": "Nitro"
+    },
+    "docker_hub": {
+      "source": "sherlock",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Pro/Team"
+    },
+    "dribbble": {
+      "source": "sherlock",
+      "type": "design",
+      "has_sub": true,
+      "sub_tier": "Pro/Business"
+    },
+    "gitlab": {
+      "source": "sherlock",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Premium/Ultimate"
+    },
+    "huggingface": {
+      "source": "sherlock",
+      "type": "AI/ML",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "ifttt": {
+      "source": "sherlock",
+      "type": "automation",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "medium": {
+      "source": "sherlock",
+      "type": "content",
+      "has_sub": true,
+      "sub_tier": "Membership"
+    },
+    "pinterest": {
+      "source": "holehe+sherlock",
+      "type": "social",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "producthunt": {
+      "source": "sherlock",
+      "type": "tech",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "redbubble": {
+      "source": "sherlock",
+      "type": "merch",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "snapchat": {
+      "source": "holehe+sherlock",
+      "type": "social",
+      "has_sub": true,
+      "sub_tier": "Snapchat+"
+    },
+    "themeforest/envato": {
+      "source": "sherlock",
+      "type": "creative/assets",
+      "has_sub": true,
+      "sub_tier": "Elements"
+    },
+    "adobe": {
+      "source": "holehe+recall",
+      "type": "creative",
+      "has_sub": true,
+      "sub_tier": "Creative Cloud"
+    },
+    "atlassian": {
+      "source": "holehe+recall",
+      "type": "dev/project",
+      "has_sub": true,
+      "sub_tier": "Jira/Confluence"
+    },
+    "github": {
+      "source": "holehe+recall",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Pro/Copilot"
+    },
+    "google": {
+      "source": "holehe",
+      "type": "productivity",
+      "has_sub": true,
+      "sub_tier": "One/Workspace"
+    },
+    "instagram": {
+      "source": "holehe",
+      "type": "social",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "patreon": {
+      "source": "holehe",
+      "type": "creator",
+      "has_sub": true,
+      "sub_tier": "Creator"
+    },
+    "quora": {
+      "source": "holehe",
+      "type": "content",
+      "has_sub": true,
+      "sub_tier": "Quora+"
+    },
+    "evernote": {
+      "source": "holehe",
+      "type": "productivity",
+      "has_sub": true,
+      "sub_tier": "Personal/Professional"
+    },
+    "garmin": {
+      "source": "holehe",
+      "type": "fitness",
+      "has_sub": true,
+      "sub_tier": "Garmin Connect+"
+    },
+    "nike": {
+      "source": "holehe",
+      "type": "fitness",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "samsung": {
+      "source": "holehe",
+      "type": "tech",
+      "has_sub": true,
+      "sub_tier": "Samsung Care+"
+    },
+    "soundcloud": {
+      "source": "holehe",
+      "type": "music",
+      "has_sub": true,
+      "sub_tier": "Go+/Next"
+    },
+    "strava": {
+      "source": "holehe",
+      "type": "fitness",
+      "has_sub": true,
+      "sub_tier": "Subscription"
+    },
+    "venmo": {
+      "source": "holehe",
+      "type": "finance",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "vivino": {
+      "source": "holehe",
+      "type": "lifestyle",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    },
+    "ebay": {
+      "source": "holehe",
+      "type": "marketplace",
+      "has_sub": false,
+      "sub_tier": "Free"
+    },
+    "nimble": {
+      "source": "holehe",
+      "type": "CRM",
+      "has_sub": true,
+      "sub_tier": "Business/Pro"
+    },
+    "pipedrive": {
+      "source": "holehe",
+      "type": "CRM",
+      "has_sub": true,
+      "sub_tier": "Professional"
+    },
+    "teamleader": {
+      "source": "holehe",
+      "type": "CRM",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "nocrm": {
+      "source": "holehe",
+      "type": "CRM",
+      "has_sub": true,
+      "sub_tier": "Expert"
+    },
+    "rocketreach": {
+      "source": "holehe",
+      "type": "lead gen",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "codecademy": {
+      "source": "holehe",
+      "type": "education",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "codepen": {
+      "source": "holehe",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "last.fm": {
+      "source": "holehe",
+      "type": "music",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "7cups": {
+      "source": "holehe",
+      "type": "therapy",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    },
+    "smule": {
+      "source": "holehe",
+      "type": "music",
+      "has_sub": true,
+      "sub_tier": "VIP"
+    },
+    "tumblr": {
+      "source": "holehe",
+      "type": "blogging",
+      "has_sub": true,
+      "sub_tier": "Post+"
+    },
+    "xing": {
+      "source": "holehe",
+      "type": "professional",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    },
+    "vrbo": {
+      "source": "holehe",
+      "type": "travel",
+      "has_sub": false,
+      "sub_tier": "Free"
+    }
+  },
+  "cancellation_targets": {
+    "any.do": {
+      "source": "holehe",
+      "type": "productivity",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    },
+    "freelancer.com": {
+      "source": "holehe+sherlock",
+      "type": "freelance",
+      "has_sub": true,
+      "sub_tier": "Freelancer Plus"
+    },
+    "hubspot": {
+      "source": "holehe",
+      "type": "CRM/marketing",
+      "has_sub": true,
+      "sub_tier": "Starter/Pro"
+    },
+    "office365": {
+      "source": "holehe",
+      "type": "productivity",
+      "has_sub": true,
+      "sub_tier": "Microsoft 365"
+    },
+    "replit": {
+      "source": "holehe",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Replit Core"
+    },
+    "spotify": {
+      "source": "holehe",
+      "type": "entertainment",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    },
+    "audiojungle/envato": {
+      "source": "sherlock",
+      "type": "creative/assets",
+      "has_sub": true,
+      "sub_tier": "Elements"
+    },
+    "discord": {
+      "source": "holehe+sherlock",
+      "type": "communication",
+      "has_sub": true,
+      "sub_tier": "Nitro"
+    },
+    "docker_hub": {
+      "source": "sherlock",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Pro/Team"
+    },
+    "dribbble": {
+      "source": "sherlock",
+      "type": "design",
+      "has_sub": true,
+      "sub_tier": "Pro/Business"
+    },
+    "gitlab": {
+      "source": "sherlock",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Premium/Ultimate"
+    },
+    "huggingface": {
+      "source": "sherlock",
+      "type": "AI/ML",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "ifttt": {
+      "source": "sherlock",
+      "type": "automation",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "medium": {
+      "source": "sherlock",
+      "type": "content",
+      "has_sub": true,
+      "sub_tier": "Membership"
+    },
+    "snapchat": {
+      "source": "holehe+sherlock",
+      "type": "social",
+      "has_sub": true,
+      "sub_tier": "Snapchat+"
+    },
+    "themeforest/envato": {
+      "source": "sherlock",
+      "type": "creative/assets",
+      "has_sub": true,
+      "sub_tier": "Elements"
+    },
+    "adobe": {
+      "source": "holehe+recall",
+      "type": "creative",
+      "has_sub": true,
+      "sub_tier": "Creative Cloud"
+    },
+    "atlassian": {
+      "source": "holehe+recall",
+      "type": "dev/project",
+      "has_sub": true,
+      "sub_tier": "Jira/Confluence"
+    },
+    "github": {
+      "source": "holehe+recall",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Pro/Copilot"
+    },
+    "google": {
+      "source": "holehe",
+      "type": "productivity",
+      "has_sub": true,
+      "sub_tier": "One/Workspace"
+    },
+    "patreon": {
+      "source": "holehe",
+      "type": "creator",
+      "has_sub": true,
+      "sub_tier": "Creator"
+    },
+    "quora": {
+      "source": "holehe",
+      "type": "content",
+      "has_sub": true,
+      "sub_tier": "Quora+"
+    },
+    "evernote": {
+      "source": "holehe",
+      "type": "productivity",
+      "has_sub": true,
+      "sub_tier": "Personal/Professional"
+    },
+    "garmin": {
+      "source": "holehe",
+      "type": "fitness",
+      "has_sub": true,
+      "sub_tier": "Garmin Connect+"
+    },
+    "samsung": {
+      "source": "holehe",
+      "type": "tech",
+      "has_sub": true,
+      "sub_tier": "Samsung Care+"
+    },
+    "soundcloud": {
+      "source": "holehe",
+      "type": "music",
+      "has_sub": true,
+      "sub_tier": "Go+/Next"
+    },
+    "strava": {
+      "source": "holehe",
+      "type": "fitness",
+      "has_sub": true,
+      "sub_tier": "Subscription"
+    },
+    "vivino": {
+      "source": "holehe",
+      "type": "lifestyle",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    },
+    "nimble": {
+      "source": "holehe",
+      "type": "CRM",
+      "has_sub": true,
+      "sub_tier": "Business/Pro"
+    },
+    "pipedrive": {
+      "source": "holehe",
+      "type": "CRM",
+      "has_sub": true,
+      "sub_tier": "Professional"
+    },
+    "teamleader": {
+      "source": "holehe",
+      "type": "CRM",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "nocrm": {
+      "source": "holehe",
+      "type": "CRM",
+      "has_sub": true,
+      "sub_tier": "Expert"
+    },
+    "rocketreach": {
+      "source": "holehe",
+      "type": "lead gen",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "codecademy": {
+      "source": "holehe",
+      "type": "education",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "codepen": {
+      "source": "holehe",
+      "type": "development",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "last.fm": {
+      "source": "holehe",
+      "type": "music",
+      "has_sub": true,
+      "sub_tier": "Pro"
+    },
+    "7cups": {
+      "source": "holehe",
+      "type": "therapy",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    },
+    "smule": {
+      "source": "holehe",
+      "type": "music",
+      "has_sub": true,
+      "sub_tier": "VIP"
+    },
+    "tumblr": {
+      "source": "holehe",
+      "type": "blogging",
+      "has_sub": true,
+      "sub_tier": "Post+"
+    },
+    "xing": {
+      "source": "holehe",
+      "type": "professional",
+      "has_sub": true,
+      "sub_tier": "Premium"
+    }
+  },
+  "total_accounts": 51,
+  "total_with_subscriptions": 40
+}

@@ -1,0 +1,2145 @@
+{
+  "scan_date": "2026-06-16T12:26:08.966847",
+  "source": "Chase Credit Card Statements (May + June 2026)",
+  "period": "04/03/2026 - 06/02/2026",
+  "total_monthly_recurring": 20978.37,
+  "total_annual_projection": 251740.44,
+  "cancellation_targets": [
+    {
+      "merchant": "United Airlines",
+      "two_month_total": 4365.5,
+      "monthly_average": 2182.75,
+      "charge_count": 11,
+      "charges": [
+        {
+          "date": "04/24",
+          "amount": 884.8
+        },
+        {
+          "date": "05/04",
+          "amount": 182.75
+        },
+        {
+          "date": "05/19",
+          "amount": 444.8
+        },
+        {
+          "date": "05/23",
+          "amount": 621.4
+        },
+        {
+          "date": "05/23",
+          "amount": 257.01
+        },
+        {
+          "date": "05/23",
+          "amount": 257.01
+        },
+        {
+          "date": "05/23",
+          "amount": 257.01
+        },
+        {
+          "date": "05/23",
+          "amount": 536.16
+        },
+        {
+          "date": "05/23",
+          "amount": 11.99
+        },
+        {
+          "date": "05/23",
+          "amount": 291.17
+        },
+        {
+          "date": "05/23",
+          "amount": 621.4
+        }
+      ]
+    },
+    {
+      "merchant": "CustomLuxPCS",
+      "two_month_total": 4252.0,
+      "monthly_average": 2126.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/29",
+          "amount": 4252.0
+        }
+      ]
+    },
+    {
+      "merchant": "Brothersplumbingheating",
+      "two_month_total": 3029.55,
+      "monthly_average": 1514.78,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/06",
+          "amount": 3029.55
+        }
+      ]
+    },
+    {
+      "merchant": "OpenRouter",
+      "two_month_total": 2987.45,
+      "monthly_average": 1493.73,
+      "charge_count": 21,
+      "charges": [
+        {
+          "date": "04/05",
+          "amount": 111.39
+        },
+        {
+          "date": "04/10",
+          "amount": 111.39
+        },
+        {
+          "date": "04/11",
+          "amount": 11.41
+        },
+        {
+          "date": "04/10",
+          "amount": 111.39
+        },
+        {
+          "date": "04/11",
+          "amount": 556.77
+        },
+        {
+          "date": "04/10",
+          "amount": 111.39
+        },
+        {
+          "date": "04/10",
+          "amount": 111.39
+        },
+        {
+          "date": "04/10",
+          "amount": 111.39
+        },
+        {
+          "date": "04/19",
+          "amount": 111.39
+        },
+        {
+          "date": "04/20",
+          "amount": 111.39
+        },
+        {
+          "date": "04/20",
+          "amount": 111.39
+        },
+        {
+          "date": "04/20",
+          "amount": 111.39
+        },
+        {
+          "date": "04/19",
+          "amount": 111.39
+        },
+        {
+          "date": "04/20",
+          "amount": 111.39
+        },
+        {
+          "date": "04/20",
+          "amount": 111.39
+        },
+        {
+          "date": "04/20",
+          "amount": 80.14
+        },
+        {
+          "date": "04/23",
+          "amount": 111.39
+        },
+        {
+          "date": "05/12",
+          "amount": 222.76
+        },
+        {
+          "date": "05/12",
+          "amount": 111.39
+        },
+        {
+          "date": "05/13",
+          "amount": 222.76
+        },
+        {
+          "date": "05/24",
+          "amount": 222.76
+        }
+      ]
+    },
+    {
+      "merchant": "3Day Blinds",
+      "two_month_total": 1958.75,
+      "monthly_average": 979.38,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/04",
+          "amount": 1958.75
+        }
+      ]
+    },
+    {
+      "merchant": "PayPal dMarkOnline",
+      "two_month_total": 1488.99,
+      "monthly_average": 744.5,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/23",
+          "amount": 837.99
+        },
+        {
+          "date": "04/26",
+          "amount": 651.0
+        }
+      ]
+    },
+    {
+      "merchant": "Total Wine",
+      "two_month_total": 1068.15,
+      "monthly_average": 534.08,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/17",
+          "amount": 509.03
+        },
+        {
+          "date": "05/15",
+          "amount": 559.12
+        }
+      ]
+    },
+    {
+      "merchant": "Uplift Desk",
+      "two_month_total": 1033.65,
+      "monthly_average": 516.83,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/04",
+          "amount": 1033.65
+        }
+      ]
+    },
+    {
+      "merchant": "Excel Medical",
+      "two_month_total": 905.2,
+      "monthly_average": 452.6,
+      "charge_count": 5,
+      "charges": [
+        {
+          "date": "04/06",
+          "amount": 283.6
+        },
+        {
+          "date": "04/15",
+          "amount": 79.0
+        },
+        {
+          "date": "05/15",
+          "amount": 79.0
+        },
+        {
+          "date": "05/20",
+          "amount": 16.6
+        },
+        {
+          "date": "05/22",
+          "amount": 447.0
+        }
+      ]
+    },
+    {
+      "merchant": "PayPal LCP Marketing",
+      "two_month_total": 825.89,
+      "monthly_average": 412.94,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/26",
+          "amount": 825.89
+        }
+      ]
+    },
+    {
+      "merchant": "Retool",
+      "two_month_total": 820.17,
+      "monthly_average": 410.08,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/06",
+          "amount": 820.17
+        }
+      ]
+    },
+    {
+      "merchant": "LegalZoom",
+      "two_month_total": 771.1,
+      "monthly_average": 385.55,
+      "charge_count": 3,
+      "charges": [
+        {
+          "date": "05/21",
+          "amount": 373.1
+        },
+        {
+          "date": "05/21",
+          "amount": 149.0
+        },
+        {
+          "date": "05/22",
+          "amount": 249.0
+        }
+      ]
+    },
+    {
+      "merchant": "Simple Way Brands",
+      "two_month_total": 770.64,
+      "monthly_average": 385.32,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "06/02",
+          "amount": 770.64
+        }
+      ]
+    },
+    {
+      "merchant": "Avis",
+      "two_month_total": 687.13,
+      "monthly_average": 343.56,
+      "charge_count": 3,
+      "charges": [
+        {
+          "date": "04/05",
+          "amount": 310.25
+        },
+        {
+          "date": "04/26",
+          "amount": 125.0
+        },
+        {
+          "date": "05/04",
+          "amount": 251.88
+        }
+      ]
+    },
+    {
+      "merchant": "Recall (GetRecall.ai)",
+      "two_month_total": 671.0,
+      "monthly_average": 335.5,
+      "charge_count": 4,
+      "charges": [
+        {
+          "date": "04/22",
+          "amount": 115.0
+        },
+        {
+          "date": "04/27",
+          "amount": 460.0
+        },
+        {
+          "date": "05/01",
+          "amount": 48.0
+        },
+        {
+          "date": "06/01",
+          "amount": 48.0
+        }
+      ]
+    },
+    {
+      "merchant": "Jina AI",
+      "two_month_total": 650.0,
+      "monthly_average": 325.0,
+      "charge_count": 13,
+      "charges": [
+        {
+          "date": "05/23",
+          "amount": 50.0
+        },
+        {
+          "date": "05/23",
+          "amount": 50.0
+        },
+        {
+          "date": "05/23",
+          "amount": 50.0
+        },
+        {
+          "date": "05/23",
+          "amount": 50.0
+        },
+        {
+          "date": "05/23",
+          "amount": 50.0
+        },
+        {
+          "date": "05/23",
+          "amount": 50.0
+        },
+        {
+          "date": "05/23",
+          "amount": 50.0
+        },
+        {
+          "date": "05/23",
+          "amount": 50.0
+        },
+        {
+          "date": "05/24",
+          "amount": 50.0
+        },
+        {
+          "date": "05/26",
+          "amount": 50.0
+        },
+        {
+          "date": "05/25",
+          "amount": 50.0
+        },
+        {
+          "date": "05/26",
+          "amount": 50.0
+        },
+        {
+          "date": "05/27",
+          "amount": 50.0
+        }
+      ]
+    },
+    {
+      "merchant": "5280 House Cleaning",
+      "two_month_total": 648.0,
+      "monthly_average": 324.0,
+      "charge_count": 3,
+      "charges": [
+        {
+          "date": "04/18",
+          "amount": 216.0
+        },
+        {
+          "date": "05/16",
+          "amount": 216.0
+        },
+        {
+          "date": "06/02",
+          "amount": 216.0
+        }
+      ]
+    },
+    {
+      "merchant": "Dynamous YouTube",
+      "two_month_total": 640.0,
+      "monthly_average": 320.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/27",
+          "amount": 640.0
+        }
+      ]
+    },
+    {
+      "merchant": "Firecrawl",
+      "two_month_total": 600.0,
+      "monthly_average": 300.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "06/01",
+          "amount": 600.0
+        }
+      ]
+    },
+    {
+      "merchant": "StubHub",
+      "two_month_total": 559.72,
+      "monthly_average": 279.86,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/24",
+          "amount": 478.78
+        },
+        {
+          "date": "04/24",
+          "amount": 80.94
+        }
+      ]
+    },
+    {
+      "merchant": "Consensus",
+      "two_month_total": 543.72,
+      "monthly_average": 271.86,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/30",
+          "amount": 15.0
+        },
+        {
+          "date": "05/07",
+          "amount": 528.72
+        }
+      ]
+    },
+    {
+      "merchant": "OpenAI",
+      "two_month_total": 499.57,
+      "monthly_average": 249.79,
+      "charge_count": 5,
+      "charges": [
+        {
+          "date": "04/22",
+          "amount": 100.0
+        },
+        {
+          "date": "05/14",
+          "amount": 42.06
+        },
+        {
+          "date": "05/14",
+          "amount": 42.06
+        },
+        {
+          "date": "05/22",
+          "amount": 210.3
+        },
+        {
+          "date": "05/26",
+          "amount": 105.15
+        }
+      ]
+    },
+    {
+      "merchant": "Miro",
+      "two_month_total": 480.0,
+      "monthly_average": 240.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/08",
+          "amount": 480.0
+        }
+      ]
+    },
+    {
+      "merchant": "Together AI",
+      "two_month_total": 405.0,
+      "monthly_average": 202.5,
+      "charge_count": 3,
+      "charges": [
+        {
+          "date": "04/20",
+          "amount": 5.0
+        },
+        {
+          "date": "04/20",
+          "amount": 150.0
+        },
+        {
+          "date": "04/24",
+          "amount": 250.0
+        }
+      ]
+    },
+    {
+      "merchant": "Browser Use",
+      "two_month_total": 400.0,
+      "monthly_average": 200.0,
+      "charge_count": 3,
+      "charges": [
+        {
+          "date": "04/21",
+          "amount": 75.0
+        },
+        {
+          "date": "04/21",
+          "amount": 250.0
+        },
+        {
+          "date": "05/21",
+          "amount": 75.0
+        }
+      ]
+    },
+    {
+      "merchant": "Apollo.io",
+      "two_month_total": 397.45,
+      "monthly_average": 198.73,
+      "charge_count": 3,
+      "charges": [
+        {
+          "date": "04/07",
+          "amount": 104.09
+        },
+        {
+          "date": "05/08",
+          "amount": 104.09
+        },
+        {
+          "date": "05/25",
+          "amount": 189.27
+        }
+      ]
+    },
+    {
+      "merchant": "Instantly",
+      "two_month_total": 389.69,
+      "monthly_average": 194.84,
+      "charge_count": 7,
+      "charges": [
+        {
+          "date": "04/14",
+          "amount": 97.0
+        },
+        {
+          "date": "04/14",
+          "amount": 1.15
+        },
+        {
+          "date": "04/14",
+          "amount": 47.0
+        },
+        {
+          "date": "04/14",
+          "amount": 49.39
+        },
+        {
+          "date": "05/14",
+          "amount": 97.0
+        },
+        {
+          "date": "05/14",
+          "amount": 97.0
+        },
+        {
+          "date": "05/14",
+          "amount": 1.15
+        }
+      ]
+    },
+    {
+      "merchant": "Modal.com",
+      "two_month_total": 361.43,
+      "monthly_average": 180.72,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/17",
+          "amount": 111.43
+        },
+        {
+          "date": "05/06",
+          "amount": 250.0
+        }
+      ]
+    },
+    {
+      "merchant": "MealPro",
+      "two_month_total": 359.09,
+      "monthly_average": 179.54,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/08",
+          "amount": 359.09
+        }
+      ]
+    },
+    {
+      "merchant": "Athletic Club (Gym)",
+      "two_month_total": 356.0,
+      "monthly_average": 178.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/20",
+          "amount": 178.0
+        },
+        {
+          "date": "05/20",
+          "amount": 178.0
+        }
+      ]
+    },
+    {
+      "merchant": "Docker",
+      "two_month_total": 302.83,
+      "monthly_average": 151.41,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/20",
+          "amount": 302.83
+        }
+      ]
+    },
+    {
+      "merchant": "Apify",
+      "two_month_total": 289.67,
+      "monthly_average": 144.84,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/15",
+          "amount": 90.67
+        },
+        {
+          "date": "05/01",
+          "amount": 199.0
+        }
+      ]
+    },
+    {
+      "merchant": "Tavily AI",
+      "two_month_total": 280.0,
+      "monthly_average": 140.0,
+      "charge_count": 4,
+      "charges": [
+        {
+          "date": "04/13",
+          "amount": 100.0
+        },
+        {
+          "date": "05/13",
+          "amount": 100.0
+        },
+        {
+          "date": "05/23",
+          "amount": 41.32
+        },
+        {
+          "date": "06/01",
+          "amount": 38.68
+        }
+      ]
+    },
+    {
+      "merchant": "Google One",
+      "two_month_total": 269.97,
+      "monthly_average": 134.98,
+      "charge_count": 3,
+      "charges": [
+        {
+          "date": "04/13",
+          "amount": 124.99
+        },
+        {
+          "date": "04/13",
+          "amount": 19.99
+        },
+        {
+          "date": "05/13",
+          "amount": 124.99
+        }
+      ]
+    },
+    {
+      "merchant": "Liberty Pet Insurance",
+      "two_month_total": 264.58,
+      "monthly_average": 132.29,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/15",
+          "amount": 132.29
+        },
+        {
+          "date": "05/15",
+          "amount": 132.29
+        }
+      ]
+    },
+    {
+      "merchant": "Tm *Dr. Neil Degrasse",
+      "two_month_total": 256.5,
+      "monthly_average": 128.25,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/06",
+          "amount": 256.5
+        }
+      ]
+    },
+    {
+      "merchant": "Voyage AI",
+      "two_month_total": 249.97,
+      "monthly_average": 124.98,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "06/02",
+          "amount": 249.97
+        }
+      ]
+    },
+    {
+      "merchant": "Gamma.app",
+      "two_month_total": 216.0,
+      "monthly_average": 108.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/06",
+          "amount": 216.0
+        }
+      ]
+    },
+    {
+      "merchant": "Sq *Alex Hohl",
+      "two_month_total": 216.0,
+      "monthly_average": 108.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/21",
+          "amount": 216.0
+        }
+      ]
+    },
+    {
+      "merchant": "Apple",
+      "two_month_total": 214.21,
+      "monthly_average": 107.11,
+      "charge_count": 13,
+      "charges": [
+        {
+          "date": "04/02",
+          "amount": 9.99
+        },
+        {
+          "date": "04/05",
+          "amount": 26.51
+        },
+        {
+          "date": "04/04",
+          "amount": 11.54
+        },
+        {
+          "date": "04/16",
+          "amount": 21.02
+        },
+        {
+          "date": "04/24",
+          "amount": 19.97
+        },
+        {
+          "date": "04/23",
+          "amount": 13.99
+        },
+        {
+          "date": "04/29",
+          "amount": 14.18
+        },
+        {
+          "date": "05/02",
+          "amount": 9.99
+        },
+        {
+          "date": "05/08",
+          "amount": 15.76
+        },
+        {
+          "date": "05/16",
+          "amount": 21.02
+        },
+        {
+          "date": "05/23",
+          "amount": 13.99
+        },
+        {
+          "date": "05/24",
+          "amount": 22.07
+        },
+        {
+          "date": "05/31",
+          "amount": 14.18
+        }
+      ]
+    },
+    {
+      "merchant": "Ollama",
+      "two_month_total": 202.64,
+      "monthly_average": 101.32,
+      "charge_count": 3,
+      "charges": [
+        {
+          "date": "04/10",
+          "amount": 20.0
+        },
+        {
+          "date": "04/14",
+          "amount": 82.64
+        },
+        {
+          "date": "05/14",
+          "amount": 100.0
+        }
+      ]
+    },
+    {
+      "merchant": "Hyperbrowser.ai",
+      "two_month_total": 200.0,
+      "monthly_average": 100.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/17",
+          "amount": 100.0
+        },
+        {
+          "date": "05/17",
+          "amount": 100.0
+        }
+      ]
+    },
+    {
+      "merchant": "Comfy.org",
+      "two_month_total": 200.0,
+      "monthly_average": 100.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/25",
+          "amount": 100.0
+        },
+        {
+          "date": "05/25",
+          "amount": 100.0
+        }
+      ]
+    },
+    {
+      "merchant": "RunPod",
+      "two_month_total": 200.0,
+      "monthly_average": 100.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/25",
+          "amount": 200.0
+        }
+      ]
+    },
+    {
+      "merchant": "AlphaVantage",
+      "two_month_total": 199.98,
+      "monthly_average": 99.99,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/23",
+          "amount": 99.99
+        },
+        {
+          "date": "05/23",
+          "amount": 99.99
+        }
+      ]
+    },
+    {
+      "merchant": "Crafters Lab",
+      "two_month_total": 199.64,
+      "monthly_average": 99.82,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/16",
+          "amount": 100.38
+        },
+        {
+          "date": "05/16",
+          "amount": 99.26
+        }
+      ]
+    },
+    {
+      "merchant": "Wellhub (Gym)",
+      "two_month_total": 199.09,
+      "monthly_average": 99.55,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/12",
+          "amount": 93.25
+        },
+        {
+          "date": "05/12",
+          "amount": 105.84
+        }
+      ]
+    },
+    {
+      "merchant": "Ben AI",
+      "two_month_total": 194.0,
+      "monthly_average": 97.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/11",
+          "amount": 97.0
+        },
+        {
+          "date": "05/11",
+          "amount": 97.0
+        }
+      ]
+    },
+    {
+      "merchant": "Speakeasy Barber",
+      "two_month_total": 192.0,
+      "monthly_average": 96.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/21",
+          "amount": 96.0
+        },
+        {
+          "date": "05/27",
+          "amount": 96.0
+        }
+      ]
+    },
+    {
+      "merchant": "Attio",
+      "two_month_total": 172.0,
+      "monthly_average": 86.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/24",
+          "amount": 86.0
+        },
+        {
+          "date": "05/24",
+          "amount": 86.0
+        }
+      ]
+    },
+    {
+      "merchant": "Euro",
+      "two_month_total": 170.0,
+      "monthly_average": 85.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/17",
+          "amount": 85.0
+        },
+        {
+          "date": "05/17",
+          "amount": 85.0
+        }
+      ]
+    },
+    {
+      "merchant": "Vienna Cleaners",
+      "two_month_total": 165.8,
+      "monthly_average": 82.9,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/10",
+          "amount": 97.05
+        },
+        {
+          "date": "04/21",
+          "amount": 68.75
+        }
+      ]
+    },
+    {
+      "merchant": "SerpApi",
+      "two_month_total": 150.0,
+      "monthly_average": 75.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/03",
+          "amount": 75.0
+        },
+        {
+          "date": "05/03",
+          "amount": 75.0
+        }
+      ]
+    },
+    {
+      "merchant": "Tripo AI",
+      "two_month_total": 144.95,
+      "monthly_average": 72.47,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "05/24",
+          "amount": 44.95
+        },
+        {
+          "date": "05/24",
+          "amount": 100.0
+        }
+      ]
+    },
+    {
+      "merchant": "Uber Trip",
+      "two_month_total": 136.37,
+      "monthly_average": 68.19,
+      "charge_count": 4,
+      "charges": [
+        {
+          "date": "04/30",
+          "amount": 63.81
+        },
+        {
+          "date": "05/03",
+          "amount": 21.46
+        },
+        {
+          "date": "05/02",
+          "amount": 8.42
+        },
+        {
+          "date": "05/31",
+          "amount": 42.68
+        }
+      ]
+    },
+    {
+      "merchant": "Cursor AI",
+      "two_month_total": 135.69,
+      "monthly_average": 67.84,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/13",
+          "amount": 72.6
+        },
+        {
+          "date": "05/13",
+          "amount": 63.09
+        }
+      ]
+    },
+    {
+      "merchant": "PlaylistHub",
+      "two_month_total": 134.0,
+      "monthly_average": 67.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/06",
+          "amount": 67.0
+        },
+        {
+          "date": "05/06",
+          "amount": 67.0
+        }
+      ]
+    },
+    {
+      "merchant": "n8n Cloud",
+      "two_month_total": 126.18,
+      "monthly_average": 63.09,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "05/01",
+          "amount": 63.09
+        },
+        {
+          "date": "06/01",
+          "amount": 63.09
+        }
+      ]
+    },
+    {
+      "merchant": "GitHub",
+      "two_month_total": 122.41,
+      "monthly_average": 61.2,
+      "charge_count": 7,
+      "charges": [
+        {
+          "date": "04/05",
+          "amount": 15.99
+        },
+        {
+          "date": "04/24",
+          "amount": 10.0
+        },
+        {
+          "date": "05/16",
+          "amount": 4.21
+        },
+        {
+          "date": "05/24",
+          "amount": 18.99
+        },
+        {
+          "date": "05/28",
+          "amount": 25.26
+        },
+        {
+          "date": "06/02",
+          "amount": 45.25
+        },
+        {
+          "date": "06/01",
+          "amount": 2.71
+        }
+      ]
+    },
+    {
+      "merchant": "Avis Fine",
+      "two_month_total": 122.0,
+      "monthly_average": 61.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/08",
+          "amount": 122.0
+        }
+      ]
+    },
+    {
+      "merchant": "HuggingFace",
+      "two_month_total": 121.59,
+      "monthly_average": 60.8,
+      "charge_count": 4,
+      "charges": [
+        {
+          "date": "04/19",
+          "amount": 100.0
+        },
+        {
+          "date": "04/19",
+          "amount": 3.59
+        },
+        {
+          "date": "05/04",
+          "amount": 9.0
+        },
+        {
+          "date": "06/02",
+          "amount": 9.0
+        }
+      ]
+    },
+    {
+      "merchant": "Formspree",
+      "two_month_total": 120.0,
+      "monthly_average": 60.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/29",
+          "amount": 120.0
+        }
+      ]
+    },
+    {
+      "merchant": "Dify",
+      "two_month_total": 118.0,
+      "monthly_average": 59.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/23",
+          "amount": 59.0
+        },
+        {
+          "date": "05/23",
+          "amount": 59.0
+        }
+      ]
+    },
+    {
+      "merchant": "LinkedIn Premium",
+      "two_month_total": 114.58,
+      "monthly_average": 57.29,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/06",
+          "amount": 57.29
+        },
+        {
+          "date": "05/06",
+          "amount": 57.29
+        }
+      ]
+    },
+    {
+      "merchant": "Namecheap",
+      "two_month_total": 114.12,
+      "monthly_average": 57.06,
+      "charge_count": 5,
+      "charges": [
+        {
+          "date": "04/03",
+          "amount": 11.48
+        },
+        {
+          "date": "04/15",
+          "amount": 4.88
+        },
+        {
+          "date": "04/15",
+          "amount": 60.0
+        },
+        {
+          "date": "04/28",
+          "amount": 14.88
+        },
+        {
+          "date": "05/03",
+          "amount": 22.88
+        }
+      ]
+    },
+    {
+      "merchant": "LinkedIn",
+      "two_month_total": 109.14,
+      "monthly_average": 54.57,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/06",
+          "amount": 109.14
+        }
+      ]
+    },
+    {
+      "merchant": "Google Workspace (tran)",
+      "two_month_total": 106.0,
+      "monthly_average": 53.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "05/01",
+          "amount": 53.0
+        },
+        {
+          "date": "06/01",
+          "amount": 53.0
+        }
+      ]
+    },
+    {
+      "merchant": "Canva",
+      "two_month_total": 102.0,
+      "monthly_average": 51.0,
+      "charge_count": 4,
+      "charges": [
+        {
+          "date": "04/13",
+          "amount": 30.0
+        },
+        {
+          "date": "04/25",
+          "amount": 21.0
+        },
+        {
+          "date": "05/13",
+          "amount": 30.0
+        },
+        {
+          "date": "05/25",
+          "amount": 21.0
+        }
+      ]
+    },
+    {
+      "merchant": "Sports Reelz",
+      "two_month_total": 100.0,
+      "monthly_average": 50.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/02",
+          "amount": 50.0
+        },
+        {
+          "date": "05/02",
+          "amount": 50.0
+        }
+      ]
+    },
+    {
+      "merchant": "Bright Data",
+      "two_month_total": 100.0,
+      "monthly_average": 50.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/03",
+          "amount": 100.0
+        }
+      ]
+    },
+    {
+      "merchant": "Hunter.io",
+      "two_month_total": 98.0,
+      "monthly_average": 49.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/14",
+          "amount": 49.0
+        },
+        {
+          "date": "05/15",
+          "amount": 49.0
+        }
+      ]
+    },
+    {
+      "merchant": "Conoco",
+      "two_month_total": 93.07,
+      "monthly_average": 46.53,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/05",
+          "amount": 93.07
+        }
+      ]
+    },
+    {
+      "merchant": "Spo*Kickapootavern",
+      "two_month_total": 91.63,
+      "monthly_average": 45.81,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/02",
+          "amount": 91.63
+        }
+      ]
+    },
+    {
+      "merchant": "Ro (Roman)",
+      "two_month_total": 90.0,
+      "monthly_average": 45.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/24",
+          "amount": 90.0
+        }
+      ]
+    },
+    {
+      "merchant": "Dairy Queen",
+      "two_month_total": 85.53,
+      "monthly_average": 42.77,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/10",
+          "amount": 85.53
+        }
+      ]
+    },
+    {
+      "merchant": "Uizard",
+      "two_month_total": 76.0,
+      "monthly_average": 38.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/22",
+          "amount": 38.0
+        },
+        {
+          "date": "05/22",
+          "amount": 38.0
+        }
+      ]
+    },
+    {
+      "merchant": "Topaz Labs",
+      "two_month_total": 74.0,
+      "monthly_average": 37.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/26",
+          "amount": 37.0
+        },
+        {
+          "date": "05/26",
+          "amount": 37.0
+        }
+      ]
+    },
+    {
+      "merchant": "Excalidraw",
+      "two_month_total": 72.0,
+      "monthly_average": 36.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/19",
+          "amount": 72.0
+        }
+      ]
+    },
+    {
+      "merchant": "Blotato",
+      "two_month_total": 58.0,
+      "monthly_average": 29.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/07",
+          "amount": 29.0
+        },
+        {
+          "date": "05/07",
+          "amount": 29.0
+        }
+      ]
+    },
+    {
+      "merchant": "Composio",
+      "two_month_total": 58.0,
+      "monthly_average": 29.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/17",
+          "amount": 29.0
+        },
+        {
+          "date": "05/20",
+          "amount": 29.0
+        }
+      ]
+    },
+    {
+      "merchant": "Google Workspace (rodg)",
+      "two_month_total": 54.13,
+      "monthly_average": 27.07,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "05/01",
+          "amount": 12.49
+        },
+        {
+          "date": "06/01",
+          "amount": 41.64
+        }
+      ]
+    },
+    {
+      "merchant": "Vercel",
+      "two_month_total": 50.05,
+      "monthly_average": 25.03,
+      "charge_count": 3,
+      "charges": [
+        {
+          "date": "04/13",
+          "amount": 7.99
+        },
+        {
+          "date": "05/02",
+          "amount": 21.03
+        },
+        {
+          "date": "06/02",
+          "amount": 21.03
+        }
+      ]
+    },
+    {
+      "merchant": "X Developer Platform",
+      "two_month_total": 50.0,
+      "monthly_average": 25.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/03",
+          "amount": 25.0
+        },
+        {
+          "date": "04/07",
+          "amount": 25.0
+        }
+      ]
+    },
+    {
+      "merchant": "Bolt (StackBlitz)",
+      "two_month_total": 50.0,
+      "monthly_average": 25.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/26",
+          "amount": 25.0
+        },
+        {
+          "date": "05/26",
+          "amount": 25.0
+        }
+      ]
+    },
+    {
+      "merchant": "Postiz",
+      "two_month_total": 49.0,
+      "monthly_average": 24.5,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/28",
+          "amount": 49.0
+        }
+      ]
+    },
+    {
+      "merchant": "LangChain LangSmith",
+      "two_month_total": 45.77,
+      "monthly_average": 22.88,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/25",
+          "amount": 6.77
+        },
+        {
+          "date": "05/02",
+          "amount": 39.0
+        }
+      ]
+    },
+    {
+      "merchant": "Windsurf",
+      "two_month_total": 42.06,
+      "monthly_average": 21.03,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/24",
+          "amount": 21.03
+        },
+        {
+          "date": "05/24",
+          "amount": 21.03
+        }
+      ]
+    },
+    {
+      "merchant": "Link.com (Dyad)",
+      "two_month_total": 42.06,
+      "monthly_average": 21.03,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/27",
+          "amount": 21.03
+        },
+        {
+          "date": "05/27",
+          "amount": 21.03
+        }
+      ]
+    },
+    {
+      "merchant": "Resend",
+      "two_month_total": 40.0,
+      "monthly_average": 20.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/06",
+          "amount": 20.0
+        },
+        {
+          "date": "05/06",
+          "amount": 20.0
+        }
+      ]
+    },
+    {
+      "merchant": "Abacus.AI",
+      "two_month_total": 40.0,
+      "monthly_average": 20.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/10",
+          "amount": 20.0
+        },
+        {
+          "date": "05/10",
+          "amount": 20.0
+        }
+      ]
+    },
+    {
+      "merchant": "TapTzy",
+      "two_month_total": 39.97,
+      "monthly_average": 19.98,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/24",
+          "amount": 34.98
+        },
+        {
+          "date": "05/24",
+          "amount": 4.99
+        }
+      ]
+    },
+    {
+      "merchant": "Spotify",
+      "two_month_total": 39.88,
+      "monthly_average": 19.94,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/09",
+          "amount": 19.94
+        },
+        {
+          "date": "05/09",
+          "amount": 19.94
+        }
+      ]
+    },
+    {
+      "merchant": "Spline.design",
+      "two_month_total": 39.68,
+      "monthly_average": 19.84,
+      "charge_count": 4,
+      "charges": [
+        {
+          "date": "05/06",
+          "amount": 25.0
+        },
+        {
+          "date": "05/08",
+          "amount": 5.0
+        },
+        {
+          "date": "05/08",
+          "amount": 5.0
+        },
+        {
+          "date": "05/08",
+          "amount": 4.68
+        }
+      ]
+    },
+    {
+      "merchant": "LightPanda",
+      "two_month_total": 38.0,
+      "monthly_average": 19.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/28",
+          "amount": 19.0
+        },
+        {
+          "date": "05/29",
+          "amount": 19.0
+        }
+      ]
+    },
+    {
+      "merchant": "Typefully",
+      "two_month_total": 32.0,
+      "monthly_average": 16.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/16",
+          "amount": 16.0
+        },
+        {
+          "date": "05/16",
+          "amount": 16.0
+        }
+      ]
+    },
+    {
+      "merchant": "Snarfs On Broadway",
+      "two_month_total": 31.83,
+      "monthly_average": 15.91,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/11",
+          "amount": 31.83
+        }
+      ]
+    },
+    {
+      "merchant": "Fly.io",
+      "two_month_total": 30.66,
+      "monthly_average": 15.33,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "05/02",
+          "amount": 12.73
+        },
+        {
+          "date": "06/02",
+          "amount": 17.93
+        }
+      ]
+    },
+    {
+      "merchant": "Town Of Vail-Parking",
+      "two_month_total": 30.0,
+      "monthly_average": 15.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/03",
+          "amount": 30.0
+        }
+      ]
+    },
+    {
+      "merchant": "Aurora Web",
+      "two_month_total": 30.0,
+      "monthly_average": 15.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/06",
+          "amount": 30.0
+        }
+      ]
+    },
+    {
+      "merchant": "Grok (xAI)",
+      "two_month_total": 30.0,
+      "monthly_average": 15.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/07",
+          "amount": 30.0
+        }
+      ]
+    },
+    {
+      "merchant": "Meetup",
+      "two_month_total": 29.98,
+      "monthly_average": 14.99,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/15",
+          "amount": 14.99
+        },
+        {
+          "date": "05/15",
+          "amount": 14.99
+        }
+      ]
+    },
+    {
+      "merchant": "NFHS Network",
+      "two_month_total": 27.98,
+      "monthly_average": 13.99,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/18",
+          "amount": 13.99
+        },
+        {
+          "date": "05/18",
+          "amount": 13.99
+        }
+      ]
+    },
+    {
+      "merchant": "Parkwe",
+      "two_month_total": 25.95,
+      "monthly_average": 12.97,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/17",
+          "amount": 25.95
+        }
+      ]
+    },
+    {
+      "merchant": "Google Cloud",
+      "two_month_total": 25.0,
+      "monthly_average": 12.5,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/23",
+          "amount": 25.0
+        }
+      ]
+    },
+    {
+      "merchant": "GenStore",
+      "two_month_total": 25.0,
+      "monthly_average": 12.5,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/28",
+          "amount": 25.0
+        }
+      ]
+    },
+    {
+      "merchant": "Tst* The Constellation",
+      "two_month_total": 24.02,
+      "monthly_average": 12.01,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/25",
+          "amount": 24.02
+        }
+      ]
+    },
+    {
+      "merchant": "X Corp Paid",
+      "two_month_total": 24.0,
+      "monthly_average": 12.0,
+      "charge_count": 4,
+      "charges": [
+        {
+          "date": "04/06",
+          "amount": 4.0
+        },
+        {
+          "date": "05/01",
+          "amount": 4.0
+        },
+        {
+          "date": "05/06",
+          "amount": 8.0
+        },
+        {
+          "date": "06/01",
+          "amount": 8.0
+        }
+      ]
+    },
+    {
+      "merchant": "Denver Airport Enterprise",
+      "two_month_total": 22.5,
+      "monthly_average": 11.25,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/05",
+          "amount": 22.5
+        }
+      ]
+    },
+    {
+      "merchant": "Etollavis",
+      "two_month_total": 22.4,
+      "monthly_average": 11.2,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/06",
+          "amount": 22.4
+        }
+      ]
+    },
+    {
+      "merchant": "HumbleFax",
+      "two_month_total": 20.0,
+      "monthly_average": 10.0,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/24",
+          "amount": 10.0
+        },
+        {
+          "date": "05/24",
+          "amount": 10.0
+        }
+      ]
+    },
+    {
+      "merchant": "Uber One",
+      "two_month_total": 19.98,
+      "monthly_average": 9.99,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/18",
+          "amount": 9.99
+        },
+        {
+          "date": "05/23",
+          "amount": 9.99
+        }
+      ]
+    },
+    {
+      "merchant": "Supermemory",
+      "two_month_total": 19.0,
+      "monthly_average": 9.5,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/27",
+          "amount": 19.0
+        }
+      ]
+    },
+    {
+      "merchant": "Tailscale",
+      "two_month_total": 18.93,
+      "monthly_average": 9.46,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/26",
+          "amount": 18.93
+        }
+      ]
+    },
+    {
+      "merchant": "Ionos",
+      "two_month_total": 17.66,
+      "monthly_average": 8.83,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/20",
+          "amount": 8.83
+        },
+        {
+          "date": "05/20",
+          "amount": 8.83
+        }
+      ]
+    },
+    {
+      "merchant": "FreeTaxUSA",
+      "two_month_total": 15.99,
+      "monthly_average": 8.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/16",
+          "amount": 15.99
+        }
+      ]
+    },
+    {
+      "merchant": "Park Lodo Towers",
+      "two_month_total": 15.0,
+      "monthly_average": 7.5,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/04",
+          "amount": 15.0
+        }
+      ]
+    },
+    {
+      "merchant": "AutoApplyMax",
+      "two_month_total": 12.16,
+      "monthly_average": 6.08,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/09",
+          "amount": 12.16
+        }
+      ]
+    },
+    {
+      "merchant": "Tst*Buddies Denver",
+      "two_month_total": 10.62,
+      "monthly_average": 5.31,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "04/19",
+          "amount": 10.62
+        }
+      ]
+    },
+    {
+      "merchant": "Brave",
+      "two_month_total": 8.04,
+      "monthly_average": 4.02,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "06/01",
+          "amount": 8.04
+        }
+      ]
+    },
+    {
+      "merchant": "Ua Inflt",
+      "two_month_total": 8.0,
+      "monthly_average": 4.0,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/04",
+          "amount": 8.0
+        }
+      ]
+    },
+    {
+      "merchant": "Railway",
+      "two_month_total": 5.0,
+      "monthly_average": 2.5,
+      "charge_count": 1,
+      "charges": [
+        {
+          "date": "05/27",
+          "amount": 5.0
+        }
+      ]
+    },
+    {
+      "merchant": "AWS",
+      "two_month_total": 1.46,
+      "monthly_average": 0.73,
+      "charge_count": 2,
+      "charges": [
+        {
+          "date": "04/02",
+          "amount": 0.79
+        },
+        {
+          "date": "05/01",
+          "amount": 0.67
+        }
+      ]
+    }
+  ]
+}
